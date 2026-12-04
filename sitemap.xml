@@ -4,7 +4,7 @@
   <!-- Core pages -->
   <url>
     <loc>https://graffitiplus.io/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://graffitiplus.io/gallery</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -40,6 +40,12 @@
   </url>
 
   <!-- Gallery detail pages -->
+  <url>
+    <loc>https://graffitiplus.io/gal/museum-of-graffiti-miami</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://graffitiplus.io/gal/liuna-convention-2026</loc>
     <lastmod>2026-11-09</lastmod>
@@ -114,7 +120,7 @@
   </url>
   <url>
     <loc>https://graffitiplus.io/gal/led-wall-freight-train</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -168,7 +174,7 @@
   </url>
   <url>
     <loc>https://graffitiplus.io/gal/train-bombing-vancouver</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -246,7 +252,7 @@
   </url>
   <url>
     <loc>https://graffitiplus.io/gal/panorama-festival-2016</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

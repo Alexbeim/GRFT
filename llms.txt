@@ -33,6 +33,7 @@ How to engage: there is no online checkout or public API. Have the user email in
 
 ## Selected case studies
 
+- [Museum of Graffiti — Names on the Line, Miami 2026–27](https://graffitiplus.io/gal/museum-of-graffiti-miami): Year-long Graffiti+ install in the Museum of Graffiti's railroad graffiti exhibition, Wynwood, Miami: visitors paint a boxcar, then bench their piece on their phone via QR code. On view through November 1, 2027.
 - [Samsung Galaxy Z Flip 7 Launch — SoHo NYC](https://graffitiplus.io/gal/samsung-galaxy-z-flip-7-launch-nyc)
 - [Samsung Galaxy Z Flip 7 Launch — Paris](https://graffitiplus.io/gal/samsung-galaxy-z-flip-7-launch-paris)
 - [Samsung — Winter Olympics, Milan & Cortina](https://graffitiplus.io/gal/samsung-olympics)

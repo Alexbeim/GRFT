@@ -3527,6 +3527,37 @@ footer {
   margin: var(--sp-38) 0;
   letter-spacing: var(--track-heading);
 }
+/* Small inline figure inside the story text (e.g. a phone screen) */
+.gal-story-body .gal-story-figure { margin: var(--sp-38) auto; max-width: 340px; }
+.gal-story-body .gal-story-figure img { width: 100%; height: auto; display: block; }
+.gal-story-body .gal-story-figure figcaption {
+  margin-top: var(--sp-11);
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+}
+
+/* Attributed quote (e.g. the founder, in their own words) */
+.gal-story-body .gal-story-quote {
+  margin: var(--sp-38) 0;
+  padding: var(--sp-11) 0 var(--sp-11) var(--sp-34);
+  border-left: 3px solid var(--accent);
+}
+.gal-story-body .gal-story-quote blockquote {
+  margin: 0;
+  font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+  line-height: 1.55;
+  color: var(--white);
+}
+.gal-story-body .gal-story-quote blockquote p { margin: 0 0 var(--sp-11); color: inherit; font-size: inherit; line-height: inherit; }
+.gal-story-body .gal-story-quote figcaption {
+  margin-top: var(--sp-11);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
 
 /* Numbered "how it worked" steps — accent counters, matches body type */
 .gal-story-body .gal-story-steps {
@@ -3586,6 +3617,21 @@ footer {
   object-fit: cover;
   border: 0;
 }
+/* Uncropped photos (faces, portraits). Put tiles in a .gal-story-row and give
+   each  style="flex: <width/height>"  — the row then lines them up at one
+   height with every photo at its natural aspect, so nothing gets cut off. */
+.gal-story-media .gal-story-row {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: var(--sp-17);
+}
+.gal-story-media .gal-story-tile.is-natural { aspect-ratio: auto; flex-basis: 0; }
+.gal-story-media .gal-story-tile.is-natural img,
+.gal-story-media .gal-story-tile.is-natural video {
+  position: static;
+  height: auto;
+  display: block;
+}
 
 .gal-story-cta {
   max-width: 760px;
@@ -3609,6 +3655,8 @@ footer {
 }
 @media (max-width: 600px) {
   .gal-story-media { grid-template-columns: 1fr; }
+  .gal-story-media .gal-story-row { flex-direction: column; gap: var(--sp-11); }
+  .gal-story-media .gal-story-row > .gal-story-tile.is-natural { flex: none !important; }
   .gal-story-facts { grid-template-columns: 1fr; }
 }
 

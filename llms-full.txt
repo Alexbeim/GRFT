@@ -111,7 +111,7 @@ What a permanent install delivers:
 
 Built for the road, built to last in place. The platform has been rebuilt over five years specifically for long-haul reliability — durable enough for daily public use in retail, venue, and attraction environments. Maintenance, content refreshes, and seasonal branding updates are all supported.
 
-Long-term clients have included flagship retail spaces, brand showrooms, festival residencies, and entertainment venues. Inquiries welcome — installs are scoped and quoted per location.
+Long-term clients have included flagship retail spaces, brand showrooms, festival residencies, entertainment venues, and the Museum of Graffiti in Miami (a year-long boxcar install in *Names on the Line*, 2026–27). Inquiries welcome — installs are scoped and quoted per location.
 
 ---
 
@@ -166,6 +166,10 @@ A multi-year project to rebuild the core platform from the ground up. Supported 
 **Nike Jordan — NBA All-Star.**
 3D object painting and AR export came online. Guests paint onto basketballs, sneakers, custom 3D forms, then take their work home as augmented reality artifacts. Art made at an event lives beyond it.
 
+### 2026 — The Museum
+**Museum of Graffiti, Wynwood, Miami — Names on the Line: Graffiti, Monikers & the American Railroad.**
+After twenty years of work, Graffiti+ entered the world's first museum dedicated to graffiti. A Graffiti+ boxcar visitors paint with a Graffiti+ spray can — followed by a QR code that lets them bench their piece on their phone as it rolls past on a freight train — is part of the museum's year-long railroad graffiti exhibition (November 14, 2026 – November 1, 2027), alongside historical photography, Bill Daniels' film *Who Is Bozo Texino?*, murals, a model railroad and hundreds of hand-painted miniature train cars. Lee Quiñones and museum co-founder Alan Ket both painted on it during Miami Art Week 2026; Martha Cooper came through the same week.
+
 ### In Development
 - **Graffiti+ for everyone.** A consumer version — same cultural roots, same real tools, built for a different scale.
 - **Immersive volumetric spaces.** Painting in every direction. The platform that started on a projected building becomes a room you step inside.
@@ -174,6 +178,7 @@ A multi-year project to rebuild the core platform from the ground up. Supported 
 
 ## Selected Case Studies
 
+- [Museum of Graffiti — Names on the Line, Miami 2026–27](https://graffitiplus.io/gal/museum-of-graffiti-miami): Year-long Graffiti+ install in the Museum of Graffiti's railroad graffiti exhibition, Wynwood, Miami: visitors paint a boxcar, then bench their piece on their phone via QR code. On view through November 1, 2027.
 - [Samsung Galaxy Z Flip 7 Launch — SoHo NYC](https://graffitiplus.io/gal/samsung-galaxy-z-flip-7-launch-nyc)
 - [Samsung Galaxy Z Flip 7 Launch — Paris](https://graffitiplus.io/gal/samsung-galaxy-z-flip-7-launch-paris)
 - [Samsung — Winter Olympics, Milan & Cortina](https://graffitiplus.io/gal/samsung-olympics)

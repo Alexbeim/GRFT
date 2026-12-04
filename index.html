@@ -503,6 +503,35 @@
       .hc-status.is-live .hc-dot { animation: none; }
       .hc-seg.is-active::before { animation: none; }
     }
+    /* ── Museum of Graffiti feature (Names on the Line, Dec 2026 – Nov 2027) ── */
+    .mog-feature { background: var(--obsidian, #000d10); color: #fff; padding: var(--sp-119) var(--sp-60); }
+    .mog-feature-inner { max-width: 1280px; margin: 0 auto; }
+    .mog-feature-label { display: inline-flex; align-items: center; gap: 10px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent, #FEBD17); margin-bottom: var(--sp-23); }
+    .mog-feature-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+    .mog-feature-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: var(--sp-68); align-items: start; }
+    .mog-feature h2 { font-size: clamp(var(--text-heading-sm, 30px), 3.4vw, var(--text-heading, 52px)); line-height: var(--lead-heading, 1.09); letter-spacing: var(--track-heading, -0.01em); font-weight: 700; color: #fff; margin: 0 0 var(--sp-38); max-width: 22ch; }
+    .mog-feature-video { margin: 0; }
+    .mog-feature-video video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #000; }
+    .mog-feature-video figcaption { margin-top: var(--sp-11); font-size: 13px; color: rgba(255,255,255,0.5); }
+    .mog-feature-text p { font-size: var(--text-body, 17px); line-height: var(--lead-body, 1.61); color: rgba(255,255,255,0.72); margin: 0 0 var(--sp-22); }
+    .mog-feature-quote { margin: var(--sp-38) 0; padding-left: var(--sp-23); border-left: 3px solid var(--accent, #FEBD17); }
+    .mog-feature-quote blockquote { margin: 0; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.5; color: #fff; }
+    .mog-feature-quote figcaption { margin-top: var(--sp-11); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+    .mog-feature-text .mog-feature-meta { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+    .mog-feature-ctas { display: flex; flex-wrap: wrap; gap: var(--sp-22); align-items: center; }
+    .mog-feature-ctas .mog-feature-link { color: #fff; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    /* Photo strip — each photo at its natural aspect (flex = width/height), so faces never crop */
+    .mog-feature-photos { display: flex; gap: var(--sp-17); margin-top: var(--sp-68); }
+    .mog-feature-photos img { flex-basis: 0; min-width: 0; width: 100%; height: auto; display: block; }
+    @media (max-width: 1024px) {
+      .mog-feature { padding: var(--sp-68) var(--sp-34); }
+      .mog-feature-grid { grid-template-columns: 1fr; gap: var(--sp-38); }
+    }
+    @media (max-width: 600px) {
+      .mog-feature { padding: var(--sp-53) 16px; }
+      .mog-feature-photos { flex-direction: column; gap: var(--sp-11); margin-top: var(--sp-38); }
+      .mog-feature-photos img { flex: none !important; }
+    }
 </style>
 </head>
 <body>
@@ -538,6 +567,18 @@
       <h1 class="hc-title">Interactive<br>digital graffiti wall</h1>
       <p class="hc-meta hc-since"><span class="grft">since 2008.</span></p>
       <a class="hc-cta" href="/rentals">Rent a wall <span>&rarr;</span></a>
+    </div>
+  </article>
+
+  <!-- Slide: Museum of Graffiti — year-long install (Dec 2026 – Nov 2027). -->
+  <article class="hc-slide" data-dur="7000" role="group" aria-roledescription="slide" aria-label="Graffiti+ at the Museum of Graffiti, Miami">
+    <div class="hc-slide-bg" style="background-image:url('/images/gal-museum-of-graffiti-miami.webp')"></div>
+    <div class="hc-slide-scrim"></div>
+    <div class="hc-slide-inner">
+      <p class="hc-status is-live"><span class="hc-dot"></span> On view through Nov 2027</p>
+      <h2 class="hc-title">Museum of Graffiti</h2>
+      <p class="hc-meta">Names on the Line · Wynwood, Miami</p>
+      <a class="hc-cta" href="/gal/museum-of-graffiti-miami.html">View project <span>&rarr;</span></a>
     </div>
   </article>
 
@@ -624,6 +665,51 @@
     <span class="v2-stat-label">Vancouver, BC</span>
   </div>
 </div>
+
+<!-- MUSEUM OF GRAFFITI FEATURE — year-long install, Dec 2026 – Nov 1 2027. Move down or remove after the show closes. -->
+<section class="mog-feature" aria-labelledby="mog-feature-title">
+  <div class="mog-feature-inner">
+    <div class="mog-feature-label">On view now &mdash; Museum of Graffiti, Miami</div>
+    <div class="mog-feature-grid">
+      <figure class="mog-feature-video">
+        <video muted loop playsinline preload="none" data-no-sound poster="/images/posters/museum-of-graffiti-miami.webp" aria-label="Lee Quiñones painting a piece across the Graffiti+ boxcar at the Museum of Graffiti in Wynwood, Miami">
+          <source src="/vid/museum-of-graffiti-miami.mp4" type="video/mp4">
+        </video>
+        <figcaption>Lee Qui&ntilde;ones painting the boxcar, opening week.</figcaption>
+      </figure>
+      <div class="mog-feature-text">
+        <h2 id="mog-feature-title">Twenty years in, we made it to the Museum of Graffiti.</h2>
+        <p>Graffiti+ is part of <em>Names on the Line: Graffiti, Monikers &amp; the American Railroad</em>, the museum's year-long show on graffiti and the freight train. Visitors paint a boxcar sitting on real ballast and rail, then scan a QR code and bench their piece on their phone as it rolls past.</p>
+        <figure class="mog-feature-quote">
+          <blockquote>&ldquo;I started writing in the mid-eighties. Nobody I painted with back then imagined graffiti in a museum, and I never pictured something I built ending up in one.&rdquo;</blockquote>
+          <figcaption>Alex Beim &mdash; founder, Graffiti+</figcaption>
+        </figure>
+        <p class="mog-feature-meta">Wynwood, Miami &middot; Through November 1, 2027</p>
+        <div class="mog-feature-ctas">
+          <a class="btn-primary" href="/gal/museum-of-graffiti-miami.html">Read the story</a>
+          <a class="mog-feature-link" href="https://museumofgraffiti.com/" target="_blank" rel="noopener">Visit the museum &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <div class="mog-feature-photos">
+      <img style="flex:0.9105" src="/images/mog-lee-quinones-alex.webp" width="1200" height="1318" alt="Lee Quiñones and Alex Beim in front of Lee's piece on the Graffiti+ boxcar at the Museum of Graffiti" loading="lazy">
+      <img style="flex:1.7778" src="/images/mog-alex-martha-cooper.webp" width="1600" height="900" alt="Alex Beim with photographer Martha Cooper outside the Museum of Graffiti in Wynwood" loading="lazy">
+      <img style="flex:1.7778" src="/images/mog-blue-yellow-piece.webp" width="1600" height="900" alt="A writer finishing a blue-and-yellow wildstyle piece across the Graffiti+ boxcar at the Museum of Graffiti, Miami" loading="lazy">
+    </div>
+  </div>
+</section>
+<script>
+  // Load + play the feature video only while it's on screen (keeps the home page light)
+  (function () {
+    var v = document.querySelector('.mog-feature-video video');
+    if (!v) return;
+    var play = function () { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    if (!('IntersectionObserver' in window)) { play(); return; }
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) play(); else if (!v.paused) v.pause(); });
+    }, { rootMargin: '200px 0px' }).observe(v);
+  })();
+</script>
 
 <!-- 3. ORIGIN -->
 <section class="v2-origin">

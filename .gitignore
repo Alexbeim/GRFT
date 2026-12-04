@@ -22,3 +22,6 @@ images/og-panorama-festival-2016.jpg
 
 # Panorama photo source originals — optimized into images/panorama-*.webp, keep originals local only
 images/Panorama/
+
+# Raw media drop folder (not deployed)
+_incoming/
