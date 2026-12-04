@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study: Graffiti+ at the Museum of Graffiti, Miami</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --obsidian: #000d10;
+    --canvas: #ffffff;
+    --slate: #8e8e95;
+    --rule: #d9dadc;
+    --accent: #FEBD17;
+    --pad: 0.55in;
+  }
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: #e9e9eb; }
+  body {
+    font-family: "Inter", sans-serif;
+    color: var(--obsidian);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 8.5in; height: 11in; margin: 0.4in auto;
+    background: var(--canvas); position: relative; overflow: hidden;
+    display: flex; flex-direction: column;
+    box-shadow: 0 2px 24px rgba(0,13,16,.12);
+  }
+  @media print {
+    html { background: none; }
+    .page { margin: 0; box-shadow: none; }
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* ── Top bar ── */
+  .top {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.26in var(--pad) 0.18in;
+  }
+  .top img { height: 0.36in; display: block; filter: invert(1); } /* logo-v4 is the dark-background version; inverted = white fill, black outline */
+  .top-label {
+    font-size: 7.5pt; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    text-align: right; line-height: 1.5;
+  }
+  .top-label span { color: var(--slate); font-weight: 500; }
+
+  /* ── Hero ── */
+  .hero { position: relative; height: 2.5in; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; display: block; }
+  .hero-tag {
+    position: absolute; left: var(--pad); bottom: 0;
+    background: var(--accent); color: var(--obsidian);
+    font-size: 7.5pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    padding: 0.07in 0.14in;
+  }
+
+  /* ── Header ── */
+  .head {
+    display: grid; grid-template-columns: 1fr 2.55in; gap: 0.4in;
+    padding: 0.24in var(--pad) 0.18in;
+    border-bottom: 1px solid var(--rule);
+  }
+  h1 { font-size: 30pt; font-weight: 700; line-height: 1.04; letter-spacing: -0.03em; margin-bottom: 0.13in; }
+  .deck { font-size: 9.6pt; line-height: 1.48; max-width: 4.3in; }
+  .deck a { border-bottom: 1.5px solid var(--accent); }
+  .facts { display: grid; gap: 0.09in; align-content: start; padding-top: 0.04in; }
+  .facts div { border-left: 3px solid var(--accent); padding-left: 0.1in; }
+  .facts dt { font-size: 6.5pt; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--slate); }
+  .facts dd { font-size: 8.5pt; font-weight: 500; line-height: 1.35; }
+
+  /* ── Three columns ── */
+  .cols {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.3in;
+    padding: 0.18in var(--pad) 0.18in;
+  }
+  .cols h2 {
+    font-size: 7.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+    padding-bottom: 0.06in; margin-bottom: 0.08in; border-bottom: 2px solid var(--obsidian);
+  }
+  .cols h2 b { color: var(--accent); font-weight: 700; margin-right: 0.05in; -webkit-text-stroke: .3px var(--obsidian); }
+  .cols p { text-wrap: pretty; font-size: 8.1pt; line-height: 1.47; }
+
+  /* ── Photo strip (natural aspect, no face crops) ── */
+  .strip { display: flex; gap: 0.07in; padding: 0 var(--pad); }
+  .strip figure { min-width: 0; }
+  .strip img { width: 100%; height: auto; display: block; }
+  .strip figcaption { font-size: 6.5pt; color: var(--slate); margin-top: 0.04in; line-height: 1.3; }
+
+  /* ── Quote + takeaways ── */
+  .bottom {
+    display: grid; grid-template-columns: 1fr 2.55in; gap: 0.4in;
+    padding: 0.16in var(--pad) 0.16in;
+    flex: 1; align-items: center;
+  }
+  .quote p { text-wrap: pretty; font-size: 11pt; font-weight: 500; line-height: 1.38; letter-spacing: -0.005em; }
+  .quote p::before { content: "\201C"; color: var(--accent); font-weight: 700; margin-right: 1px; }
+  .quote p::after { content: "\201D"; color: var(--accent); font-weight: 700; margin-left: 1px; }
+  .quote cite { display: block; margin-top: 0.08in; font-style: normal; font-size: 7.5pt; color: var(--slate); letter-spacing: .04em; }
+  .proof { list-style: none; display: grid; gap: 0.04in; }
+  .proof li { font-size: 8.2pt; line-height: 1.35; padding-left: 0.17in; position: relative; }
+  .proof li::before { content: ""; position: absolute; left: 0; top: 0.045in; width: 0.08in; height: 0.08in; background: var(--accent); }
+
+  /* ── Footer ── */
+  .foot {
+    background: var(--obsidian); color: var(--canvas);
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.2in var(--pad);
+    font-size: 7.5pt; letter-spacing: .03em;
+  }
+  .foot-tag { font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .foot-links { display: flex; gap: 0.22in; }
+  .foot-links span { color: var(--slate); margin-right: 0.04in; }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="top">
+    <img src="../images/logo-v4.webp" alt="Graffiti+">
+    <div class="top-label">Case Study<br><span>Museum of Graffiti &middot; Miami</span></div>
+  </header>
+
+  <div class="hero">
+    <img src="../images/mog-blue-yellow-piece.webp" alt="A writer finishing a blue-and-yellow piece across the full Graffiti+ boxcar at the Museum of Graffiti, Miami">
+    <div class="hero-tag">Permanent feature &middot; Since December 2026</div>
+  </div>
+
+  <section class="head">
+    <div>
+      <h1>Now part of the<br>Museum of Graffiti.</h1>
+      <p class="deck">The <a href="https://museumofgraffiti.com/">Museum of Graffiti</a> in Wynwood made Graffiti+ a permanent feature: a full-size boxcar visitors paint with a Graffiti+ can, then bench on their phone. It opened with <em>Names on the Line</em>, the museum's freight-train show, during Miami Art Week 2026.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Partner</dt><dd>Museum of Graffiti, Wynwood, Miami</dd></div>
+      <div><dt>Exhibition</dt><dd><em>Names on the Line: Graffiti, Monikers &amp; the American Railroad</em></dd></div>
+      <div><dt>Launch</dt><dd>Miami Art Week, December 2026</dd></div>
+      <div><dt>Format</dt><dd>Boxcar on screens over real ballast and rail + benching on your phone</dd></div>
+    </dl>
+  </section>
+
+  <section class="cols">
+    <div>
+      <h2><b>01</b>The show</h2>
+      <p><em>Names on the Line</em> looks at the freight car as graffiti's longest-running canvas, from rail workers' chalk monikers to writers' names crossing the country. Photography, film, murals, a model railroad and hundreds of hand-painted miniature cars tell that story. The boxcar is where visitors stop looking and pick up a can.</p>
+    </div>
+    <div>
+      <h2><b>02</b>The boxcar</h2>
+      <p>The side of a freight car fills the screens, set on real ballast and rail with a bench in front and the model railroad curving past. Visitors paint it with a Graffiti+ can. When they finish, a QR code puts them on a bench by the tracks on their phone: a freight rolls through and their piece comes past on one of the cars. They keep the video.</p>
+    </div>
+    <div>
+      <h2><b>03</b>The opening</h2>
+      <p><a href="https://www.leequinones.com/"><strong>Lee Qui&ntilde;ones</strong></a> painted the car at launch, and <strong>Ket</strong>, the museum's co-founder, painted too. Writers from Miami and out of town took turns all week next to people who had never held a can. Martha Cooper came through. The show runs to November 2027; the boxcar stays after it closes.</p>
+    </div>
+  </section>
+
+  <section class="strip">
+    <figure style="flex:1"><img src="../images/gal-museum-of-graffiti-miami.webp" alt="Lee Quiñones painting a piece across the Graffiti+ boxcar"><figcaption>Lee Qui&ntilde;ones on the boxcar</figcaption></figure>
+    <figure style="flex:1"><img src="../images/mog-boxcar-model-railroad.webp" alt="A writer painting a blue piece on the Graffiti+ boxcar, with the bench and the show's model railroad in front"><figcaption>Behind the show's model railroad</figcaption></figure>
+    <figure style="flex:1"><img src="../images/mog-yellow-throwie.webp" alt="A visitor painting a yellow throw-up on the Graffiti+ boxcar while another visitor watches"><figcaption>Visitors take turns on the car</figcaption></figure>
+    <figure style="flex:1"><img src="../images/mog-alex-martha-cooper.webp" alt="Graffiti+ founder Alex Beim with photographer Martha Cooper outside the Museum of Graffiti in Wynwood"><figcaption>With Martha Cooper, Wynwood</figcaption></figure>
+  </section>
+
+  <section class="bottom">
+    <blockquote class="quote">
+      <p>Every time a writer stepped up to that car, I was watching their hands, not the screen. If it feels right to them, we did our job.</p>
+      <cite>Alex Beim, founder of Graffiti+</cite>
+    </blockquote>
+    <ul class="proof">
+      <li>A permanent home in a museum built to tell graffiti's story</li>
+      <li>Painted by Lee Qui&ntilde;ones and Ket at launch</li>
+      <li>Every visitor leaves with a video of their own piece</li>
+      <li>Built with writers first, since 2008</li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <span class="foot-tag">Graffiti+ &middot; since 2008</span>
+    <div class="foot-links">
+      <a href="https://graffitiplus.io/gal/museum-of-graffiti-miami"><span>Full story</span>graffitiplus.io/gal/museum-of-graffiti-miami</a>
+      <a href="mailto:info@graffitiplus.io">info@graffitiplus.io</a>
+    </div>
+  </footer>
+
+</main>
+</body>
+</html>
