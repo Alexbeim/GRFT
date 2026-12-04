@@ -3600,6 +3600,9 @@ footer {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--sp-17);
 }
+/* Photos are spread through the story (body / media / body ...), so a body
+   that follows a photo block doesn't need its own top padding. */
+.gal-story-media + .gal-story-body { padding-top: 0; }
 .gal-story-media .gal-story-tile {
   position: relative;
   aspect-ratio: 4 / 3;

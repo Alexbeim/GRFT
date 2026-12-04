@@ -100,6 +100,67 @@
     document.head.appendChild(s);
   }
 
+  // ── AUTOPLAY SAFETY NET ───────────────────────────────────────────────────
+  // The autoplay attribute alone isn't always enough: iPhones in Low Power
+  // Mode, some Safari power settings and slow first loads leave the hero on
+  // its poster. Force muted inline play, retry when a video scrolls into view
+  // or on the visitor's first touch/scroll/key, and if the browser still
+  // refuses, show a play button on the hero so it's one tap, never a dead still.
+  function ensureAutoplay() {
+    const vids = [...document.querySelectorAll('video[autoplay]')];
+    if (!vids.length) return;
+
+    const style = document.createElement('style');
+    style.textContent =
+      '.gal-play-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;' +
+      'border:0;background:rgba(0,13,16,0.72);color:#FEBD17;cursor:pointer;display:grid;place-items:center;z-index:4;' +
+      'box-shadow:0 0 0 2px rgba(254,189,23,0.6);transition:transform .2s ease;}' +
+      '.gal-play-btn:hover{transform:translate(-50%,-50%) scale(1.06);}' +
+      '.gal-play-btn svg{width:30px;height:30px;margin-left:4px;}';
+    document.head.appendChild(style);
+
+    const tryPlay = (v) => {
+      v.muted = true;            // autoplay is only allowed muted
+      v.playsInline = true;
+      const p = v.play();
+      return p && p.then ? p : Promise.resolve();
+    };
+
+    const addPlayButton = (v) => {
+      const box = v.parentElement;
+      if (!box || box.querySelector('.gal-play-btn')) return;
+      if (getComputedStyle(box).position === 'static') box.style.position = 'relative';
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'gal-play-btn';
+      b.setAttribute('aria-label', 'Play video');
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+      b.addEventListener('click', () => { tryPlay(v).then(() => b.remove(), () => {}); });
+      v.addEventListener('playing', () => b.remove(), { once: true });
+      box.appendChild(b);
+    };
+
+    const hero = document.querySelector('.gal-story-hero video[autoplay]');
+    vids.forEach((v) => {
+      tryPlay(v).catch(() => { if (v === hero) addPlayButton(v); });
+    });
+
+    // Retry anything still paused once the visitor interacts with the page.
+    const retry = () => {
+      vids.forEach((v) => { if (v.paused) tryPlay(v).catch(() => {}); });
+    };
+    ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach((ev) =>
+      window.addEventListener(ev, retry, { once: true, passive: true }));
+
+    // And whenever a paused autoplay video comes into view.
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting && e.target.paused) tryPlay(e.target).catch(() => {}); });
+      }, { threshold: 0.25 });
+      vids.forEach((v) => io.observe(v));
+    }
+  }
+
   // ── helpers ────────────────────────────────────────────────────────────────
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, c => ({
@@ -112,7 +173,9 @@
   loadVideoSound();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', setupNav);
+    document.addEventListener('DOMContentLoaded', ensureAutoplay);
   } else {
     setupNav();
+    ensureAutoplay();
   }
 })();
