@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Graffiti+ | The Original Interactive Digital Graffiti Wall Since 2008</title>
-  <meta name="description" content="Graffiti+ is the original interactive digital graffiti wall — a hands-on graffiti experience built from the culture since 2008. Event activations, brand events, festivals, and augmented reality events on 6 continents.">
+  <meta name="description" content="Graffiti+ is the original interactive digital graffiti wall: a hands-on graffiti experience built from the culture since 2008. Event activations, brand events, festivals, and augmented reality events on 6 continents.">
   <link rel="canonical" href="https://graffitiplus.io/">
 
   <!-- Search engine site verification -->
@@ -61,7 +61,7 @@
       "height": 512
     },
     "image": "https://graffitiplus.io/images/og-image-hero.jpg?v=2",
-    "description": "Graffiti+ is the original interactive digital graffiti wall — a hands-on graffiti experience for event activations, brand events, festivals, and augmented reality events. Built from the culture since 2008, deployed across 6 continents for Nike, Samsung, Porsche, Google, Disney, Louis Vuitton, Chanel, Hennessy, and IBM.",
+    "description": "Graffiti+ is the original interactive digital graffiti wall: a hands-on graffiti experience for event activations, brand events, festivals, and augmented reality events. Built from the culture since 2008, deployed across 6 continents for Nike, Samsung, Porsche, Google, Disney, Louis Vuitton, Chanel, Hennessy, and IBM.",
     "slogan": "Pioneering digital graffiti since 2008.",
     "foundingDate": "2008",
     "foundingLocation": {
@@ -114,7 +114,7 @@
     "@id": "https://graffitiplus.io/#website",
     "url": "https://graffitiplus.io/",
     "name": "Graffiti+",
-    "description": "The original interactive digital graffiti wall — event activations worldwide since 2008.",
+    "description": "The original interactive digital graffiti wall. Event activations worldwide since 2008.",
     "publisher": {"@id": "https://graffitiplus.io/#organization"},
     "inLanguage": "en-US"
   }
@@ -125,7 +125,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Interactive Digital Graffiti Wall — Event Activation Rental",
+    "name": "Interactive Digital Graffiti Wall | Event Activation Rental",
     "serviceType": "Interactive event installation rental",
     "provider": {"@id": "https://graffitiplus.io/#organization"},
     "areaServed": "Worldwide",
@@ -159,7 +159,7 @@
         "name": "Does the interactive graffiti wall work outdoors?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. The LED configuration is built for outdoor use — modular panels that stay fully visible in direct sunlight. LCD and projection setups work best indoors or in shaded environments. For outdoor event activations, we recommend the LED configuration."
+          "text": "Yes. The LED configuration is built for outdoor use: modular panels that stay fully visible in direct sunlight. LCD and projection setups work best indoors or in shaded environments. For outdoor event activations, we recommend the LED configuration."
         }
       },
       {
@@ -175,7 +175,7 @@
         "name": "Can multiple people paint on the digital graffiti wall at the same time?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. An LED configuration supports multiple simultaneous painters — the larger the setup, the more users at once. LCD supports 1–2 users and projection supports 2–3. For high-traffic events, LED is the right call."
+          "text": "Yes. An LED configuration supports multiple simultaneous painters. The larger the setup, the more users at once. LCD supports 1-2 users and projection supports 2-3. For high-traffic events, LED is the right call."
         }
       },
       {
@@ -183,7 +183,7 @@
         "name": "Can we use our own graphics and branding on the interactive graffiti wall?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes — and most clients do. We build custom digital stencils, backgrounds, spray-can labels, and brand overlays into every activation. Your brand lives inside the interactive graffiti wall experience, not just on a banner beside it."
+          "text": "Yes, and most clients do. We build custom digital stencils, backgrounds, spray-can labels, and brand overlays into every activation. Your brand lives inside the interactive graffiti wall experience, not just on a banner beside it."
         }
       },
       {
@@ -191,7 +191,7 @@
         "name": "Does Graffiti+ bring the LED screen, or does the venue provide it?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Either works. Most setups pair the Graffiti+ platform with a screen sourced by the venue or production team — we integrate seamlessly with what's on site. When that's not an option, we source the right configuration for your space."
+          "text": "Either works. Most setups pair the Graffiti+ platform with a screen sourced by the venue or production team. We integrate seamlessly with what's on site. When that's not an option, we source the right configuration for your space."
         }
       },
       {
@@ -199,7 +199,7 @@
         "name": "How far in advance should we book Graffiti+?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We recommend reaching out at least 4–6 weeks ahead for US events. International activations may require more lead time depending on equipment logistics and crew travel. For large-scale festivals or multi-city tours, earlier is always better."
+          "text": "We recommend reaching out at least 4-6 weeks ahead for US events. International activations may require more lead time depending on equipment logistics and crew travel. For large-scale festivals or multi-city tours, earlier is always better."
         }
       },
       {
@@ -215,7 +215,7 @@
         "name": "What does Graffiti+ need from the venue on-site?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Standard 110V power and floor space. Graffiti+ brings the full rig — controllers, custom cans, software, AV gear, and crew. The display itself is sorted with the client: a venue-provided LED screen, your own, or one sourced through us. Setup typically takes 2–4 hours depending on configuration."
+          "text": "Standard 110V power and floor space. Graffiti+ brings the full rig: controllers, custom cans, software, AV gear, and crew. The display itself is sorted with the client: a venue-provided LED screen, your own, or one sourced through us. Setup typically takes 2-4 hours depending on configuration."
         }
       }
     ]
@@ -300,7 +300,7 @@
       opacity: 1;
       visibility: visible;
       transition: opacity 1.5s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s;
-      z-index: 2;
+      z-index: 3;        /* above the paint canvas (z 2) so the copy can fade in DURING the reveal */
       cursor: pointer;   /* whole slide clicks through to its project page */
     }
     .hc-slide-bg {
@@ -318,8 +318,13 @@
         linear-gradient(to top, rgba(0,7,9,0.86) 0%, rgba(0,7,9,0.30) 42%, rgba(0,7,9,0.05) 70%),
         linear-gradient(to right, rgba(0,7,9,0.62) 0%, rgba(0,7,9,0) 55%);
     }
-    /* Scrim fades in with the copy, once the paint reveal has finished */
+    /* Scrim fades in with the copy */
     .hc-slide.is-revealed .hc-slide-scrim { opacity: 1; }
+    /* During the paint reveal the canvas (below) draws the images; the active slide hides its own
+       background but keeps scrim + copy on top, so the text fades in while the image is painted in. */
+    .hc-slide.is-active.is-painting { transition: none; }
+    .hc-slide.is-painting .hc-slide-bg { opacity: 0; }
+    .hc-slide.is-painting .hc-slide-scrim { opacity: 1; transition: none; }
 
     /* ---- Paint-reveal transition canvas (driven by the buff video as a luminance mask) ---- */
     .hc-paint {
@@ -372,16 +377,11 @@
     .hc-title {
       font-family: 'Inter', sans-serif;
       font-weight: 800;
-      font-size: clamp(42px, 7vw, 92px);
+      font-size: clamp(38px, 5.8vw, 74px);   /* one size for every slide, matching the intro */
       line-height: 0.98;
       letter-spacing: -0.025em;
       margin: 0 0 14px;
       color: #fff;
-    }
-    /* Intro slide is a feature like the others — only the hand-style "since 2008" differs */
-    .hc-slide--brand .hc-title {
-      font-size: clamp(38px, 5.8vw, 74px);
-      line-height: 0.98;
     }
     .hc-since { margin: 0 0 26px; line-height: 0.6; }
     .hc-since .grft {
@@ -424,7 +424,11 @@
     .hc-slide.is-revealed .hc-title  { transition-delay: 0.15s; }
     .hc-slide.is-revealed .hc-meta   { transition-delay: 0.25s; }
     .hc-slide.is-revealed .hc-cta,
+    .hc-slide.is-revealed .hc-ctas,
     .hc-slide.is-revealed .btn-primary { transition-delay: 0.35s; }
+    /* Brand slide carries two exits (rentals + gallery) so both are reachable from the first screen */
+    .hc-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 30px; }
+    .hc-cta--alt { border-bottom-color: rgba(255,255,255,0.16); color: rgba(255,255,255,0.85); }
 
     /* ---- Segmented progress / position timer ---- */
     .hc-progress {
@@ -461,8 +465,8 @@
       animation: hcSeg var(--hc-dur, 6000ms) linear forwards;
     }
     @keyframes hcSeg { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    .hero-carousel:hover .hc-seg.is-active::before { animation-play-state: paused; }
-
+    .hero-carousel:hover .hc-seg.is-active::before,
+    .hero-carousel.is-held .hc-seg.is-active::before { animation-play-state: paused; }
     /* ---- Prev / next arrows ---- */
     .hc-arrows {
       position: absolute;
@@ -487,11 +491,13 @@
 
     /* ---- Responsive ---- */
     @media (max-width: 760px) {
-      .hero-carousel { height: clamp(520px, 88svh, 760px); }
+      /* Shorter on phones so the stats bar peeks in and signals there's more below
+         (Clarity: almost half of visitors never scrolled past the hero) */
+      .hero-carousel { height: clamp(500px, 80svh, 720px); }
+      .hc-title { font-size: clamp(2.3rem, 11vw, 3.4rem); }
       .hc-arrows { display: none; }
       .hc-progress { bottom: 40px; }
       .hc-seg { width: 34px; }
-      .hc-slide--brand .hc-title { font-size: clamp(2.3rem, 11vw, 3.4rem); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -503,7 +509,7 @@
       .hc-status.is-live .hc-dot { animation: none; }
       .hc-seg.is-active::before { animation: none; }
     }
-    /* ── Museum of Graffiti feature (Names on the Line, Dec 2026 – Nov 2027) ── */
+    /* Museum of Graffiti feature (permanent install, opened Dec 2026) */
     .mog-feature { background: var(--obsidian, #000d10); color: #fff; padding: var(--sp-119) var(--sp-60); }
     .mog-feature-inner { max-width: 1280px; margin: 0 auto; }
     .mog-feature-label { display: inline-flex; align-items: center; gap: 10px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent, #FEBD17); margin-bottom: var(--sp-23); }
@@ -518,9 +524,18 @@
     .mog-feature-quote blockquote { margin: 0; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.5; color: #fff; }
     .mog-feature-quote figcaption { margin-top: var(--sp-11); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
     .mog-feature-text .mog-feature-meta { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+    .v2-origin-text a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent, #FEBD17); text-underline-offset: 3px; }
+    .v2-origin-text a:hover { color: var(--accent, #FEBD17); }
+    /* Stats link through (they drew dead clicks) */
+    a.v2-stat-item { color: inherit; text-decoration: none; transition: background 0.2s ease; }
+    a.v2-stat-item:hover .v2-stat-label { color: var(--accent, #FEBD17); }
+    .mog-visit { margin-top: var(--sp-38); padding: var(--sp-23) var(--sp-23) var(--sp-23); border: 1px solid rgba(254,189,23,0.35); background: rgba(254,189,23,0.05); }
+    .mog-visit-title { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent, #FEBD17); margin-bottom: var(--sp-11); }
+    .mog-feature-text .mog-visit-text { margin: 0 0 var(--sp-11); color: rgba(255,255,255,0.85); }
+    .mog-visit-addr { font-style: normal; font-size: 14px; color: rgba(255,255,255,0.6); margin-bottom: var(--sp-22); }
     .mog-feature-ctas { display: flex; flex-wrap: wrap; gap: var(--sp-22); align-items: center; }
     .mog-feature-ctas .mog-feature-link { color: #fff; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-    /* Photo strip — each photo at its natural aspect (flex = width/height), so faces never crop */
+    /* Photo strip: each photo at its natural aspect (flex = width/height), so faces never crop */
     .mog-feature-photos { display: flex; gap: var(--sp-17); margin-top: var(--sp-68); }
     .mog-feature-photos img { flex-basis: 0; min-width: 0; width: 100%; height: auto; display: block; }
     @media (max-width: 1024px) {
@@ -556,34 +571,37 @@
 </nav>
 
 <!-- 1. HERO CAROUSEL -->
-<section class="hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Graffiti+ — who we are and featured projects">
+<section class="hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Graffiti+: who we are and featured projects">
 
   <!-- Slide 0: Intro / origin — links to the About (history) page -->
-  <article class="hc-slide hc-slide--brand is-active" data-dur="6000" role="group" aria-roledescription="slide" aria-label="Graffiti+ — since 2008">
+  <article class="hc-slide hc-slide--brand is-active" data-dur="5000" role="group" aria-roledescription="slide" aria-label="Graffiti+, since 2008">
     <div class="hc-slide-bg" style="background-image:url('/images/hero.webp')"></div>
     <div class="hc-slide-scrim"></div>
     <div class="hc-slide-inner">
       <p class="hc-status"><span class="hc-dot"></span> The original</p>
       <h1 class="hc-title">Interactive<br>digital graffiti wall</h1>
       <p class="hc-meta hc-since"><span class="grft">since 2008.</span></p>
-      <a class="hc-cta" href="/rentals">Rent a wall <span>&rarr;</span></a>
+      <div class="hc-ctas">
+        <a class="hc-cta" href="/rentals">Rent a wall <span>&rarr;</span></a>
+        <a class="hc-cta hc-cta--alt" href="/gallery">See the work <span>&rarr;</span></a>
+      </div>
     </div>
   </article>
 
-  <!-- Slide: Museum of Graffiti — year-long install (Dec 2026 – Nov 2027). -->
-  <article class="hc-slide" data-dur="7000" role="group" aria-roledescription="slide" aria-label="Graffiti+ at the Museum of Graffiti, Miami">
+  <!-- Slide: Museum of Graffiti, permanent install (opened Dec 2026). -->
+  <article class="hc-slide" data-dur="5500" role="group" aria-roledescription="slide" aria-label="Graffiti+ is now a permanent feature at the Museum of Graffiti, Miami">
     <div class="hc-slide-bg" style="background-image:url('/images/gal-museum-of-graffiti-miami.webp')"></div>
     <div class="hc-slide-scrim"></div>
     <div class="hc-slide-inner">
-      <p class="hc-status is-live"><span class="hc-dot"></span> On view through Nov 2027</p>
-      <h2 class="hc-title">Museum of Graffiti</h2>
-      <p class="hc-meta">Names on the Line · Wynwood, Miami</p>
-      <a class="hc-cta" href="/gal/museum-of-graffiti-miami.html">View project <span>&rarr;</span></a>
+      <p class="hc-status is-live"><span class="hc-dot"></span> Now permanent · Wynwood, Miami</p>
+      <h2 class="hc-title">We are at the<br>Museum of Graffiti</h2>
+      <p class="hc-meta">Lee Qui&ntilde;ones painting our boxcar on opening week</p>
+      <a class="hc-cta" href="/gal/museum-of-graffiti-miami.html">Watch Lee paint <span>&rarr;</span></a>
     </div>
   </article>
 
   <!-- Slide 1: MGM Cotai -->
-  <article class="hc-slide" data-dur="6000" role="group" aria-roledescription="slide" aria-label="MGM Cotai">
+  <article class="hc-slide" data-dur="4500" role="group" aria-roledescription="slide" aria-label="MGM Cotai">
     <div class="hc-slide-bg" style="background-image:url('/images/mgm_cotai_lobby.webp')"></div>
     <div class="hc-slide-scrim"></div>
     <div class="hc-slide-inner">
@@ -595,7 +613,7 @@
   </article>
 
   <!-- Slide 2: i Light Singapore (live) -->
-  <article class="hc-slide" data-dur="6000" role="group" aria-roledescription="slide" aria-label="i Light Singapore">
+  <article class="hc-slide" data-dur="4500" role="group" aria-roledescription="slide" aria-label="i Light Singapore">
     <div class="hc-slide-bg" style="background-image:url('/images/ilight.jpg')"></div>
     <div class="hc-slide-scrim"></div>
     <div class="hc-slide-inner">
@@ -607,7 +625,7 @@
   </article>
 
   <!-- Slide 3: Samsung Galaxy — New York -->
-  <article class="hc-slide" data-dur="6000" role="group" aria-roledescription="slide" aria-label="Samsung Galaxy Z Flip 7 — New York">
+  <article class="hc-slide" data-dur="4500" role="group" aria-roledescription="slide" aria-label="Samsung Galaxy Z Flip 7, New York">
     <div class="hc-slide-bg" style="background-image:url('/images/gal-samsung-galaxy-z-flip-7-launch-nyc.webp')"></div>
     <div class="hc-slide-scrim"></div>
     <div class="hc-slide-inner">
@@ -619,7 +637,7 @@
   </article>
 
   <!-- Slide 4: F1 Las Vegas -->
-  <article class="hc-slide" data-dur="6000" role="group" aria-roledescription="slide" aria-label="F1 Las Vegas Grand Prix">
+  <article class="hc-slide" data-dur="4500" role="group" aria-roledescription="slide" aria-label="F1 Las Vegas Grand Prix">
     <div class="hc-slide-bg" style="background-image:url('/images/gal-f1-las-vegas-grand-prix.webp')"></div>
     <div class="hc-slide-scrim"></div>
     <div class="hc-slide-inner">
@@ -645,49 +663,54 @@
 
 <!-- 2. STATS BAR -->
 <div class="v2-stats-bar">
-  <div class="v2-stat-item">
+  <a class="v2-stat-item" href="/about">
     <span class="v2-stat-num grft">18</span>
     <span class="v2-stat-label">Years of deployment</span>
-  </div>
+  </a>
   <div class="v2-stat-divider"></div>
-  <div class="v2-stat-item">
+  <a class="v2-stat-item" href="/gallery">
     <span class="v2-stat-num grft">500+</span>
     <span class="v2-stat-label">Global activations</span>
-  </div>
+  </a>
   <div class="v2-stat-divider"></div>
-  <div class="v2-stat-item">
+  <a class="v2-stat-item" href="/gallery">
     <span class="v2-stat-num grft">6</span>
     <span class="v2-stat-label">Continents</span>
-  </div>
+  </a>
   <div class="v2-stat-divider"></div>
-  <div class="v2-stat-item">
+  <a class="v2-stat-item" href="/about">
     <span class="v2-stat-num grft">2008</span>
     <span class="v2-stat-label">Vancouver, BC</span>
-  </div>
+  </a>
 </div>
 
-<!-- MUSEUM OF GRAFFITI FEATURE — year-long install, Dec 2026 – Nov 1 2027. Move down or remove after the show closes. -->
+<!-- MUSEUM OF GRAFFITI FEATURE: permanent install, opened Dec 2026 with Names on the Line. -->
 <section class="mog-feature" aria-labelledby="mog-feature-title">
   <div class="mog-feature-inner">
-    <div class="mog-feature-label">On view now &mdash; Museum of Graffiti, Miami</div>
+    <div class="mog-feature-label">Now permanent &middot; Museum of Graffiti, Miami</div>
     <div class="mog-feature-grid">
       <figure class="mog-feature-video">
         <video muted loop playsinline preload="none" data-no-sound poster="/images/posters/museum-of-graffiti-miami.webp" aria-label="Lee Quiñones painting a piece across the Graffiti+ boxcar at the Museum of Graffiti in Wynwood, Miami">
           <source src="/vid/museum-of-graffiti-miami.mp4" type="video/mp4">
         </video>
-        <figcaption>Lee Qui&ntilde;ones painting the boxcar, opening week.</figcaption>
+        <figcaption><a href="https://www.leequinones.com/" target="_blank" rel="noopener">Lee Qui&ntilde;ones</a> painting the boxcar, opening week.</figcaption>
       </figure>
       <div class="mog-feature-text">
         <h2 id="mog-feature-title">Twenty years in, we made it to the Museum of Graffiti.</h2>
-        <p>Graffiti+ is part of <em>Names on the Line: Graffiti, Monikers &amp; the American Railroad</em>, the museum's year-long show on graffiti and the freight train. Visitors paint a boxcar sitting on real ballast and rail, then scan a QR code and bench their piece on their phone as it rolls past.</p>
+        <p>Graffiti+ is now a permanent feature at the <a href="https://museumofgraffiti.com/" target="_blank" rel="noopener">Museum of Graffiti</a> in Wynwood. It opened with <em>Names on the Line: Graffiti, Monikers &amp; the American Railroad</em>, the museum's show on graffiti and the freight train. Visitors paint a boxcar sitting on real ballast and rail, then scan a QR code and bench their piece on their phone as it rolls past.</p>
         <figure class="mog-feature-quote">
           <blockquote>&ldquo;I started writing in the mid-eighties. Nobody I painted with back then imagined graffiti in a museum, and I never pictured something I built ending up in one.&rdquo;</blockquote>
-          <figcaption>Alex Beim &mdash; founder, Graffiti+</figcaption>
+          <figcaption>Alex Beim, founder of Graffiti+</figcaption>
         </figure>
-        <p class="mog-feature-meta">Wynwood, Miami &middot; Through November 1, 2027</p>
-        <div class="mog-feature-ctas">
-          <a class="btn-primary" href="/gal/museum-of-graffiti-miami.html">Read the story</a>
-          <a class="mog-feature-link" href="https://museumofgraffiti.com/" target="_blank" rel="noopener">Visit the museum &rarr;</a>
+        <div class="mog-visit">
+          <div class="mog-visit-title">Paint it in Miami</div>
+          <p class="mog-visit-text">Pick up a can, paint the boxcar, then bench your piece on your phone. Open to every museum visitor, every day the museum is open.</p>
+          <address class="mog-visit-addr">Museum of Graffiti &middot; 276 NW 26th Street, Wynwood, Miami</address>
+          <div class="mog-feature-ctas">
+            <a class="btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Museum+of+Graffiti%2C+276+NW+26th+St%2C+Miami%2C+FL+33127" target="_blank" rel="noopener">Get directions</a>
+            <a class="mog-feature-link" href="https://museumofgraffiti.com/" target="_blank" rel="noopener">Hours &amp; tickets &rarr;</a>
+            <a class="mog-feature-link" href="/gal/museum-of-graffiti-miami.html">Read the story &rarr;</a>
+          </div>
         </div>
       </div>
     </div>
@@ -716,10 +739,10 @@
   <div class="v2-origin-label">The Original</div>
   <div class="v2-origin-inner">
     <div class="v2-origin-left">
-      <h2 class="v2-origin-heading">Two decades in,<br>and still perfecting it.<br>It's our most authentic experience yet—<br>and we're still pushing.</h2>
+      <h2 class="v2-origin-heading">Two decades in,<br>and still perfecting it.<br>It's our most authentic experience yet,<br>and we're still pushing.</h2>
       <div class="v2-origin-text">
-        <p>Graffiti+ started in Vancouver in 2008 — not as a product, but as a question: what happens when you put real spray-can tools in people's hands, in public, at scale? We started by projecting onto city buildings, asking writers to test it before anyone else got near it. What came back wasn't feedback. It was participation.</p>
-        <p>Since then we've run 500+ activations on six continents for brands including Louis Vuitton, Nike, Chanel, Hennessy, Porsche, Google, and IBM. The technology has evolved. The premise hasn't. Eighteen years of doing one thing, done right.</p>
+        <p>Graffiti+ started in Vancouver in 2008, not as a product, but as a question: what happens when you put real spray-can tools in people's hands, in public, at scale? We started by projecting onto city buildings, asking writers to test it before anyone else got near it. What came back wasn't feedback. It was participation.</p>
+        <p>Since then we've run <a href="/gallery">500+ activations on six continents</a> for brands including Louis Vuitton, Nike, Chanel, Hennessy, Porsche, Google, and IBM. The technology has evolved. The premise hasn't. Eighteen years of doing one thing, done right.</p>
       </div>
     </div>
     <div class="v2-origin-video">
@@ -785,13 +808,13 @@
       <div class="v4-how-num">01</div>
       <div class="v4-how-img"><img src="/images/how-setup.webp" alt="Graffiti+ crew setting up AV equipment for an interactive digital graffiti wall at an event venue" loading="lazy"></div>
       <h3>We arrive<br>and set up</h3>
-      <p>Our team handles full setup and takedown — software, controllers, custom cans, AV gear, and crew. We'll spec the display together: a venue screen, yours, or one sourced through us.</p>
+      <p>Our team handles full setup and takedown: software, controllers, custom cans, AV gear, and crew. We'll spec the display together: a venue screen, yours, or one sourced through us.</p>
     </div>
     <div class="v4-how-step">
       <div class="v4-how-num">02</div>
       <div class="v4-how-img"><img src="/images/how-pickup.webp" alt="Event guest picking up a custom-branded digital spray can controller" loading="lazy"></div>
       <h3>Guests pick up<br>a can</h3>
-      <p>Our custom-branded spray cans even have real sound effects. No instruction needed — it's intuitive by design and draws a crowd immediately.</p>
+      <p>Our custom-branded spray cans even have real sound effects. No instruction needed. It's intuitive by design and draws a crowd immediately.</p>
     </div>
     <div class="v4-how-step">
       <div class="v4-how-num">03</div>
@@ -832,11 +855,11 @@
     <div class="v4-use-cases-right">
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        <div><strong>Brand activations</strong><span>Custom-built for your identity and crowd</span><p class="v4-uc-more"><span>We build the whole moment around your identity — custom cans, your colours and logo on the wall, and a finished piece every guest takes home. The crowd does the painting; the brand gets the credit.</span></p></div>
+        <div><strong>Brand activations</strong><span>Custom-built for your identity and crowd</span><p class="v4-uc-more"><span>We build the whole moment around your identity: custom cans, your colours and logo on the wall, and a finished piece every guest takes home. The crowd does the painting; the brand gets the credit.</span></p></div>
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-        <div><strong>Music festivals</strong><span>High footfall, organic energy, zero friction</span><p class="v4-uc-more"><span>Drop it anywhere with foot traffic and it runs itself — no aerosols, no clean-up, no line that stalls. Festival-goers walk up between sets, grab a can, and leave their mark on the wall.</span></p></div>
+        <div><strong>Music festivals</strong><span>High footfall, organic energy, zero friction</span><p class="v4-uc-more"><span>Drop it anywhere with foot traffic and it runs itself. No aerosols, no clean-up, no line that stalls. Festival-goers walk up between sets, grab a can, and leave their mark on the wall.</span></p></div>
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
@@ -844,7 +867,7 @@
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-        <div><strong>Corporate events</strong><span>Fun activities for teams — moments that actually stick</span><p class="v4-uc-more"><span>Hand a team real spray cans and watch the room loosen up — no skill needed, everyone's in, and the wall fills with something they made together.</span></p></div>
+        <div><strong>Corporate events</strong><span>Fun activities for teams, moments that actually stick</span><p class="v4-uc-more"><span>Hand a team real spray cans and watch the room loosen up. No skill needed, everyone's in, and the wall fills with something they made together.</span></p></div>
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
@@ -852,15 +875,15 @@
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-        <div><strong>Theme parks</strong><span>Repeatable, scalable, crowd-tested</span><p class="v4-uc-more"><span>Built to run all day, every day — repeatable, scalable, and crowd-tested for the kind of throughput a park demands, with nothing to refill or clean.</span></p></div>
+        <div><strong>Theme parks</strong><span>Repeatable, scalable, crowd-tested</span><p class="v4-uc-more"><span>Built to run all day, every day: repeatable, scalable, and crowd-tested for the kind of throughput a park demands, with nothing to refill or clean.</span></p></div>
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-        <div><strong>Product launches</strong><span>Art-led reveal moments people remember</span><p class="v4-uc-more"><span>Turn the reveal into a moment people paint themselves — an art-led unveiling the room creates together, and one that lands harder than any banner.</span></p></div>
+        <div><strong>Product launches</strong><span>Art-led reveal moments people remember</span><p class="v4-uc-more"><span>Turn the reveal into a moment people paint themselves: an art-led unveiling the room creates together, and one that lands harder than any banner.</span></p></div>
       </button>
       <button type="button" class="v4-use-case-item" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8l4 4-4 4M8 12h8"/></svg>
-        <div><strong>Sports activations</strong><span>Fan engagement built around culture</span><p class="v4-uc-more"><span>Fan engagement rooted in culture, not gimmicks — give the crowd a wall, a can, and a reason to rep the team in their own hand.</span></p></div>
+        <div><strong>Sports activations</strong><span>Fan engagement built around culture</span><p class="v4-uc-more"><span>Fan engagement rooted in culture, not gimmicks. Give the crowd a wall, a can, and a reason to rep the team in their own hand.</span></p></div>
       </button>
     </div>
   </div>
@@ -872,7 +895,7 @@
   <div class="v4-fe-header">
     <div class="v2-origin-label" style="color:var(--accent)">Built for every hand</div>
     <h2>From pro writers<br>to first-timers.</h2>
-    <p>One art experience, two control modes. Pro Mode replicates real spray can physics — pressure, cap size, distance, drips. Simple Mode dials it back so anyone can walk up, pick up the can, and make something they're proud of.</p>
+    <p>One art experience, two control modes. Pro Mode replicates real spray can physics: pressure, cap size, distance, drips. Simple Mode dials it back so anyone can walk up, pick up the can, and make something they're proud of.</p>
   </div>
 
   <!-- TWO PANELS -->
@@ -885,7 +908,7 @@
       <div class="v4-fe-panel-content">
         <span class="v4-fe-badge">Pro Mode</span>
         <h3>Built with writers.<br>For writers.</h3>
-        <p>Exact spray can physics — pressure, cap size, distance, drips. The can is the controller. No touchscreen, no joystick. If you paint walls, you'll feel at home the moment you pick it up.</p>
+        <p>Exact spray can physics: pressure, cap size, distance, drips. The can is the controller. No touchscreen, no joystick. If you paint walls, you'll feel at home the moment you pick it up.</p>
       </div>
     </div>
 
@@ -896,7 +919,7 @@
       <div class="v4-fe-panel-content">
         <span class="v4-fe-badge">Simple Mode</span>
         <h3>Zero barrier.<br>Anybody paints.</h3>
-        <p>Selectable control levels let anyone engage — kids, first-timers, guests who've never held a can. Point, press, paint. Real participation, zero learning curve.</p>
+        <p>Selectable control levels let anyone engage: kids, first-timers, guests who've never held a can. Point, press, paint. Real participation, zero learning curve.</p>
       </div>
     </div>
 
@@ -908,7 +931,7 @@
     <div class="v4-fe-showcase-text">
       <div class="v2-origin-label" style="color:var(--accent)">Live at scale</div>
       <h3>Multiple writers.<br>One wall.</h3>
-      <p>Same tools, same physics — more hands, more energy. The wall gets louder.</p>
+      <p>Same tools, same physics, more hands, more energy. The wall gets louder.</p>
     </div>
   </div>
 
@@ -982,9 +1005,9 @@
         <img src="/images/nba_jayson_tatum.webp" alt="Nike Jordan NBA All-Star 2025 activation" loading="lazy">
       </div>
       <div class="v4-highlight-body">
-        <div class="v4-highlight-client">Nike Jordan — NBA All-Star Games 2025</div>
+        <div class="v4-highlight-client">Nike Jordan · NBA All-Star Games 2025</div>
         <h3>Jayson Tatum tagged his own basketball.</h3>
-        <p>Jordan brought us in to power their pop-up activation space at NBA All-Star weekend. Fans designed custom 3D basketballs using our tech, then took their art home in AR — perfect for sharing. The vibes were electric, and even Jayson Tatum jumped in to tag his own ball.</p>
+        <p>Jordan brought us in to power their pop-up activation space at NBA All-Star weekend. Fans designed custom 3D basketballs using our tech, then took their art home in AR, perfect for sharing. The vibes were electric, and even Jayson Tatum jumped in to tag his own ball.</p>
         <a href="/gal/nba-all-star-2025.html" class="v4-highlight-link">View project →</a>
       </div>
     </div>
@@ -994,7 +1017,7 @@
         <img src="/images/daredevil.webp" alt="Disney Daredevil Comicon Toronto 2025 activation" loading="lazy">
       </div>
       <div class="v4-highlight-body">
-        <div class="v4-highlight-client">The Walt Disney Company — Comicon Toronto 2025</div>
+        <div class="v4-highlight-client">The Walt Disney Company · Comicon Toronto 2025</div>
         <h3>Design it. Press it. Walk away wearing it.</h3>
         <p>We teamed up with Disney at Comicon Toronto to power the main activation booth for the Daredevil series launch. Fans painted bold designs on our screens, which were instantly printed as custom T-shirts. Our booth became the standout moment of the entire event.</p>
         <a href="/gal/disney-comiccon-toronto.html" class="v4-highlight-link">View project →</a>
@@ -1006,9 +1029,9 @@
         <img src="/images/rolling_loud_modelo_mural.webp" alt="Modelo Rolling Loud 2025 festival activation" loading="lazy">
       </div>
       <div class="v4-highlight-body">
-        <div class="v4-highlight-client">Modelo — Rolling Loud 2025, LA &amp; Miami</div>
+        <div class="v4-highlight-client">Modelo · Rolling Loud 2025, LA &amp; Miami</div>
         <h3>Hip hop culture, activated.</h3>
-        <p>We partnered with Modelo to level up the fan experience at Rolling Loud in LA and Miami — giving music lovers a chance to tap into their inner artist and engage with the core elements of hip hop culture. Moments fans shared across social, amplifying the vibe far beyond the festival grounds.</p>
+        <p>We partnered with Modelo to level up the fan experience at Rolling Loud in LA and Miami, giving music lovers a chance to tap into their inner artist and engage with the core elements of hip hop culture. Moments fans shared across social, amplifying the vibe far beyond the festival grounds.</p>
         <a href="/gal/modelo-rolling-loud.html" class="v4-highlight-link">View project →</a>
       </div>
     </div>
@@ -1018,9 +1041,9 @@
         <img src="/images/gal-samsung-galaxy-z-flip-7-launch-nyc.webp" alt="Samsung King's Cross London concept store activation" loading="lazy">
       </div>
       <div class="v4-highlight-body">
-        <div class="v4-highlight-client">Samsung — Galaxy Z Flip 7 Launch, SoHo NYC</div>
+        <div class="v4-highlight-client">Samsung · Galaxy Z Flip 7 Launch, SoHo NYC</div>
         <h3>Custom can. Live wall. Built for everyone.</h3>
-        <p>For the Galaxy Z Flip 7 launch at Samsung's Galaxy Experience Space in SoHo, we ran the LED wall through August 2025 in collaboration with Cheil Worldwide. Guests selected colours and nozzle settings directly on the Flip 7 — then tagged the wall in real time with a custom 3D-printed spray can. Dialled in for experienced writers and first-timers alike.</p>
+        <p>For the Galaxy Z Flip 7 launch at Samsung's Galaxy Experience Space in SoHo, we ran the LED wall through August 2025 in collaboration with Cheil Worldwide. Guests selected colours and nozzle settings directly on the Flip 7, then tagged the wall in real time with a custom 3D-printed spray can. Dialled in for experienced writers and first-timers alike.</p>
         <a href="/gal/samsung-galaxy-z-flip-7-launch-nyc.html" class="v4-highlight-link">View project →</a>
       </div>
     </div>
@@ -1041,14 +1064,14 @@
         </div>
       </div>
       <div class="v4-testimonial">
-        <p class="v4-quote">"We've done photo booths, VR, the works. Nothing gets guests as physically engaged as this. The spray can is the key — people immediately get it and want to try."</p>
+        <p class="v4-quote">"We've done photo booths, VR, the works. Nothing gets guests as physically engaged as this. The spray can is the key. People immediately get it and want to try."</p>
         <div class="v4-attr">
           <span class="v4-attr-name">Mia R.</span>
           <span class="v4-attr-role">Experiential Producer, Live Nation</span>
         </div>
       </div>
       <div class="v4-testimonial">
-        <p class="v4-quote">"Running it outdoors at a festival with 40,000 people — we were nervous. The LED wall handled full sun without a hitch. The team ran it flawlessly for three days straight."</p>
+        <p class="v4-quote">"Running it outdoors at a festival with 40,000 people, we were nervous. The LED wall handled full sun without a hitch. The team ran it flawlessly for three days straight."</p>
         <div class="v4-attr">
           <span class="v4-attr-name">Carlos V.</span>
           <span class="v4-attr-role">Head of Partnerships, Rolling Loud</span>
@@ -1064,7 +1087,7 @@
   <div class="v4-community-header">
     <div class="v2-origin-label" style="color:var(--accent)">Beyond the booth</div>
     <h2>Not everything we do<br>ends up in the gallery.</h2>
-    <p>Some of our most meaningful work happens away from the activation floor — in communities, with local artists, and for reasons that go beyond the brief.</p>
+    <p>Some of our most meaningful work happens away from the activation floor: in communities, with local artists, and for reasons that go beyond the brief.</p>
   </div>
   <div class="v4-community-grid">
 
@@ -1075,7 +1098,7 @@
       <div class="v4-community-text">
         <div class="v4-community-num">01</div>
         <h3>Large-scale installation, Macau</h3>
-        <p>A large-scale collaborative installation built with and for the local graffiti community in Macau. Not a brand activation — a cultural moment, made to last.</p>
+        <p>A large-scale collaborative installation built with and for the local graffiti community in Macau. Not a brand activation. A cultural moment, made to last.</p>
       </div>
     </div>
 
@@ -1086,7 +1109,7 @@
       <div class="v4-community-text">
         <div class="v4-community-num">02</div>
         <h3>Supporting grassroots graffiti</h3>
-        <p>We sponsor and show up for independent graffiti jams, writer meetups, and street art events — because the culture that built us deserves to be invested in, not just borrowed from.</p>
+        <p>We sponsor and show up for independent graffiti jams, writer meetups, and street art events, because the culture that built us deserves to be invested in, not just borrowed from.</p>
       </div>
     </div>
 
@@ -1114,7 +1137,7 @@
     <div class="v4-faq-list">
       <details class="v4-faq-item">
         <summary>Does it work outdoors?</summary>
-        <p>Yes. The LED configuration is built for outdoor use — modular panels that stay fully visible in direct sunlight. LCD and projection setups work best indoors or in shaded environments. If you're planning an outdoor event activation, we'll recommend the right configuration for your conditions.</p>
+        <p>Yes. The LED configuration is built for outdoor use: modular panels that stay fully visible in direct sunlight. LCD and projection setups work best indoors or in shaded environments. If you're planning an outdoor event activation, we'll recommend the right configuration for your conditions.</p>
       </details>
       <details class="v4-faq-item">
         <summary>What staffing do you provide?</summary>
@@ -1122,19 +1145,19 @@
       </details>
       <details class="v4-faq-item">
         <summary>Can multiple people paint at the same time?</summary>
-        <p>Yes. An LED configuration supports multiple simultaneous painters — the larger the setup, the more users at once. LCD supports 1–2 users and projection supports 2–3. For high-traffic events, LED is the right call.</p>
+        <p>Yes. An LED configuration supports multiple simultaneous painters. The larger the setup, the more users at once. LCD supports 1-2 users and projection supports 2-3. For high-traffic events, LED is the right call.</p>
       </details>
       <details class="v4-faq-item">
         <summary>Can we use our own graphics and branding?</summary>
-        <p>Absolutely — and most clients do. We build custom digital stencils, backgrounds, spray can labels, and brand overlays into every activation. Your brand lives inside the interactive graffiti wall experience, not just on a banner beside it.</p>
+        <p>Absolutely, and most clients do. We build custom digital stencils, backgrounds, spray can labels, and brand overlays into every activation. Your brand lives inside the interactive graffiti wall experience, not just on a banner beside it.</p>
       </details>
       <details class="v4-faq-item">
         <summary>Do you bring the LED screen, or do we provide it?</summary>
-        <p>Either works. Most setups pair our platform with a screen sourced by your venue or production team — we integrate seamlessly with what's on site. When that's not an option, we can source the right configuration for your space. Send us your specs and we'll figure out the best approach together.</p>
+        <p>Either works. Most setups pair our platform with a screen sourced by your venue or production team. We integrate seamlessly with what's on site. When that's not an option, we can source the right configuration for your space. Send us your specs and we'll figure out the best approach together.</p>
       </details>
       <details class="v4-faq-item">
         <summary>How far in advance should we book?</summary>
-        <p>We recommend reaching out at least 4–6 weeks ahead for US events. International activations may require more lead time depending on equipment logistics and crew travel. For large-scale festivals or multi-city tours, earlier is always better.</p>
+        <p>We recommend reaching out at least 4-6 weeks ahead for US events. International activations may require more lead time depending on equipment logistics and crew travel. For large-scale festivals or multi-city tours, earlier is always better.</p>
       </details>
       <details class="v4-faq-item">
         <summary>What kind of events is this right for?</summary>
@@ -1142,7 +1165,7 @@
       </details>
       <details class="v4-faq-item">
         <summary>What do you need from us on-site?</summary>
-        <p>Standard 110V power and floor space. We bring the full Graffiti+ rig — controllers, custom cans, software, AV gear, and crew. The display itself we sort with you: a venue-provided LED screen, your own, or one sourced through us. Setup typically takes 2–4 hours depending on configuration.</p>
+        <p>Standard 110V power and floor space. We bring the full Graffiti+ rig: controllers, custom cans, software, AV gear, and crew. The display itself we sort with you: a venue-provided LED screen, your own, or one sourced through us. Setup typically takes 2-4 hours depending on configuration.</p>
       </details>
     </div>
   </div>
@@ -1153,8 +1176,8 @@
   <h2>Let's talk.</h2>
   <p class="contact-sub">We'll get back to you right away to schedule a call and live demo.</p>
   <div class="contact-email-cta">
-    <p class="contact-email-prompt">Drop us a line with a few details about your event — we read every message and reply fast.</p>
-    <a class="btn-email" href="mailto:info@graffitiplus.io?subject=Graffiti%2B%20enquiry&body=Hi%20Graffiti%2B%20team%2C%0A%0AEvent%20date%3A%0ACity%20%2F%20venue%3A%0AAudience%20size%3A%0AWhat%20you%27re%20planning%3A%0A%0A">Email us</a>
+    <p class="contact-email-prompt">Drop us a line with a few details about your event. We read every message and reply fast.</p>
+    <a class="btn-email" data-demo="contact-section" href="mailto:info@graffitiplus.io?subject=Graffiti%2B%20enquiry&body=Hi%20Graffiti%2B%20team%2C%0A%0AEvent%20date%3A%0ACity%20%2F%20venue%3A%0AAudience%20size%3A%0AWhat%20you%27re%20planning%3A%0A%0A">Send a message</a>
     <a class="btn-email" href="tel:+13239916463" style="margin-left: 10px;">Call +1 (323) 991-6463</a>
     <!-- mailto fails silently for webmail-only users; always show the address itself -->
     <p class="contact-email-addr">
@@ -1295,7 +1318,8 @@
   var reduce   = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var current  = 0;
 
-  var PAINT_MS = 2600;   // length of the paint-reveal transition
+  var PAINT_MS = 1500;   // length of the paint-reveal transition
+  var COPY_AT  = 0.3;    // fade the new slide's copy in once the reveal is this far along
   var MASK_W   = 480;    // mask resolution (soft, so low res is fine and cheap)
 
   // Buff "spray" frames as a deterministic sprite sheet (7x7 = 49 cumulative-coverage frames),
@@ -1304,7 +1328,7 @@
   var sprite = new Image();
   sprite.src = '/images/buff-sprite.jpg';
 
-  var durs = slides.map(function (s) { return parseInt(s.getAttribute('data-dur'), 10) || 6000; });
+  var durs = slides.map(function (s) { return parseInt(s.getAttribute('data-dur'), 10) || 4500; });
 
   // Pull each slide's background image URL, preload an <img> for canvas drawing.
   function bgUrl(i) {
@@ -1395,13 +1419,14 @@
     dctx.globalCompositeOperation = 'source-over';
     dctx.clearRect(0, 0, W, H);
     drawCover(dctx, oldImg, oldImg.naturalWidth, oldImg.naturalHeight, W, H);
-    drawScrim(dctx, W, H);
+    if (slideEl) slideEl.classList.add('is-painting');
 
-    var start = null;
+    var start = null, copyShown = false;
     function frame(ts) {
       if (token !== paintToken) return;                 // superseded by a newer transition
       if (start === null) start = ts;
       var p = Math.min(1, (ts - start) / PAINT_MS);
+      if (!copyShown && p >= COPY_AT && slideEl) { copyShown = true; slideEl.classList.add('is-revealed'); }
 
       // Pick the buff coverage frame for this progress (frames are cumulative, so no accumulation).
       var idx = Math.min(SPRITE_FRAMES - 1, Math.max(0, Math.round(p * (SPRITE_FRAMES - 1))));
@@ -1425,12 +1450,11 @@
       }
       actx.putImageData(alpha, 0, 0);
 
-      // Compose: old image (with its scrim, to match the screen) as base,
-      // new image painted in through the mask.
+      // Compose: old image as base, new image painted in through the mask.
+      // (The scrim comes from the active slide's CSS, layered above this canvas.)
       dctx.globalCompositeOperation = 'source-over';
       dctx.clearRect(0, 0, W, H);
       drawCover(dctx, oldImg, oldImg.naturalWidth, oldImg.naturalHeight, W, H);
-      drawScrim(dctx, W, H);
 
       tctx.globalCompositeOperation = 'source-over';
       tctx.clearRect(0, 0, W, H);
@@ -1449,7 +1473,7 @@
     function finish() {
       if (token !== paintToken) return;
       dctx.clearRect(0, 0, canvas.width, canvas.height); // clear to transparent -> crisp new slide shows
-      if (slideEl) slideEl.classList.add('is-revealed'); // fade in copy + scrim afterward
+      if (slideEl) { slideEl.classList.remove('is-painting'); slideEl.classList.add('is-revealed'); }
     }
     requestAnimationFrame(frame);
     // Wall-clock guarantee: end 100% revealed even if rAF is throttled (backgrounded tab).
@@ -1481,7 +1505,7 @@
     current = i;
     slides.forEach(function (s, k) {
       s.classList.toggle('is-active', k === i);
-      s.classList.remove('is-revealed');     // hide copy + scrim while the transition runs
+      s.classList.remove('is-revealed', 'is-painting');     // reset; copy fades back in during the reveal
     });
 
     segs.forEach(function (s, k) {
@@ -1533,7 +1557,25 @@
   // Whole-slide click-through: people click the big image/title expecting to
   // open the project (Clarity showed heavy dead clicks here). Anything that
   // isn't a control follows the active slide's CTA link.
+  // Swipe left/right on touch screens (arrows are hidden on phones).
+  // Holding a finger on the hero also pauses the timer, like hover does on desktop.
+  var swiped = false, tx = 0, ty = 0;
+  root.addEventListener('touchstart', function (e) {
+    var t = e.touches[0]; tx = t.clientX; ty = t.clientY; swiped = false;
+    root.classList.add('is-held');
+  }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    root.classList.remove('is-held');
+    var t = e.changedTouches[0], dx = t.clientX - tx, dy = t.clientY - ty;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      swiped = true;
+      go(dx < 0 ? next(current) : prev(current));
+    }
+  }, { passive: true });
+  root.addEventListener('touchcancel', function () { root.classList.remove('is-held'); }, { passive: true });
+
   root.addEventListener('click', function (e) {
+    if (swiped) { swiped = false; e.preventDefault(); return; }
     if (e.target.closest('a, button, .hc-progress, .hc-arrows')) return;
     var slide = e.target.closest('.hc-slide.is-active') || slides[current];
     var cta = slide && slide.querySelector('.hc-cta');
@@ -1542,6 +1584,57 @@
 
   go(0);
 })();
+</script>
+<!-- Photo lightbox: the How it works and Museum photos drew dead and rage clicks
+     (people expect them to open). Click/tap opens the full image; Esc, tap or X closes. -->
+<style>
+  .v4-how-img img, .mog-feature-photos img { cursor: zoom-in; }
+  .zoom-overlay { position: fixed; inset: 0; z-index: 10000; background: rgba(0,7,9,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 56px 20px 24px; opacity: 0; transition: opacity .25s ease; cursor: zoom-out; }
+  .zoom-overlay.is-open { opacity: 1; }
+  .zoom-overlay img { max-width: min(1400px, 100%); max-height: calc(100svh - 140px); width: auto; height: auto; object-fit: contain; display: block; }
+  .zoom-overlay p { max-width: 760px; margin: 16px 0 0; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.7); text-align: center; }
+  .zoom-close { position: absolute; top: 12px; right: 14px; width: 44px; height: 44px; background: none; border: 0; color: #fff; font-size: 30px; line-height: 1; cursor: pointer; }
+</style>
+<script>
+  (function () {
+    var imgs = document.querySelectorAll('.v4-how-img img, .mog-feature-photos img');
+    if (!imgs.length) return;
+    var ov, big, cap, last;
+    function close() {
+      ov.classList.remove('is-open');
+      document.documentElement.style.overflow = '';
+      setTimeout(function () { ov.hidden = true; }, 250);
+      if (last && last.focus) last.focus();
+    }
+    function open(img) {
+      if (!ov) {
+        ov = document.createElement('div');
+        ov.className = 'zoom-overlay';
+        ov.setAttribute('role', 'dialog');
+        ov.setAttribute('aria-modal', 'true');
+        ov.innerHTML = '<button type="button" class="zoom-close" aria-label="Close">&times;</button><img alt=""><p></p>';
+        document.body.appendChild(ov);
+        big = ov.querySelector('img'); cap = ov.querySelector('p');
+        ov.addEventListener('click', close);
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !ov.hidden) close(); });
+      }
+      last = img;
+      big.src = img.currentSrc || img.src;
+      big.alt = img.alt;
+      cap.textContent = img.alt;
+      ov.hidden = false;
+      document.documentElement.style.overflow = 'hidden';
+      requestAnimationFrame(function () { ov.classList.add('is-open'); });
+      ov.querySelector('.zoom-close').focus();
+    }
+    Array.prototype.forEach.call(imgs, function (img) {
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      img.setAttribute('aria-label', 'Enlarge photo: ' + img.alt);
+      img.addEventListener('click', function () { open(img); });
+      img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+    });
+  })();
 </script>
 <script defer src="/js/video-sound.js"></script>
 <script>
@@ -1556,5 +1649,6 @@
     });
   });
 </script>
+<script defer src="/js/demo-request.js"></script>
 </body>
 </html>
