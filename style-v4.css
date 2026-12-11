@@ -119,6 +119,18 @@ nav .nav-links {
   gap: 36px !important;
 }
 
+/* Seven links plus "Book a demo": keep every link on one line and tighten the
+   spacing between full desktop and the hamburger breakpoint (900px). */
+nav .nav-links a { white-space: nowrap; }
+@media (max-width: 1240px) and (min-width: 901px) {
+  nav .nav-links { gap: 20px !important; }
+  nav .nav-links a { font-size: 13px !important; }
+  .nav-right { gap: 20px !important; }
+}
+@media (max-width: 1040px) and (min-width: 901px) {
+  nav { padding: 18px 24px !important; }
+}
+
 nav .nav-links a:hover,
 nav .nav-links a.active {
   color: var(--canvas);

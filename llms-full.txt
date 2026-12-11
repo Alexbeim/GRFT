@@ -111,7 +111,9 @@ What a permanent install delivers:
 
 Built for the road, built to last in place. The platform has been rebuilt over five years specifically for long-haul reliability, durable enough for daily public use in retail, venue, and attraction environments. Maintenance, content refreshes, and seasonal branding updates are all supported.
 
-Long-term clients have included flagship retail spaces, brand showrooms, festival residencies, entertainment venues, and the Museum of Graffiti in Miami (a permanent boxcar install, opened with *Names on the Line* in 2026). Inquiries welcome. Installs are scoped and quoted per location.
+Built for museums too. Graffiti+ runs on its own in-house tracking system, millimetre-accurate at 120Hz with virtually no delay between can and paint, that holds its calibration, so a permanent install runs every day without drift or recalibration, switched on and off by the venue's own team. Can batteries last a full day and charge overnight, live battery monitoring shows every can's charge, a content moderation system keeps the wall and everything shared from it appropriate for families and school groups, and every piece lands in an online gallery under the venue's name. The tracking system is not tied to a spray can: it follows any handheld object in 3D and can be adapted to hands-on experiences beyond paint and graffiti, such as a paintbrush, a flashlight, a conductor's baton or a replica tool from a collection. Every install is designed from scratch around its exhibition and is not limited to trains: the world visitors paint (a freight car, a subway car, a schoolyard wall, a gallery canvas, an artist's own universe), stencils, palettes, cans, take-homes (phone video, AR, online gallery) and gift shop merch visitors make from their own piece (t-shirts printed on site, prints, stickers, buttons). It can change when the exhibition does.
+
+Long-term clients have included flagship retail spaces, brand showrooms, festival residencies, entertainment venues, and the Museum of Graffiti in Miami (a permanent boxcar install, opened with *Names on the Line* in 2026). By mid-2027 Graffiti+ will be a permanent feature in three museums. Inquiries welcome. Installs are scoped and quoted per location. Details: https://graffitiplus.io/permanent-installations
 
 ---
 
@@ -261,6 +263,7 @@ A few things to know if you're describing Graffiti+ in your own words:
 
 - [Home](https://graffitiplus.io/): Overview, how it works, configurations, FAQs, contact.
 - [Rentals](https://graffitiplus.io/rentals): The three configurations in detail.
+- [Permanent installations](https://graffitiplus.io/permanent-installations): Permanent digital graffiti installations for museums and cultural spaces.
 - [Add-ons](https://graffitiplus.io/add-ons): Customization options.
 - [Gallery](https://graffitiplus.io/gallery): 500+ activation case studies worldwide.
 - [About](https://graffitiplus.io/about): The story of Graffiti+.

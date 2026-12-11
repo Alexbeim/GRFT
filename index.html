@@ -529,23 +529,14 @@
     /* Stats link through (they drew dead clicks) */
     a.v2-stat-item { color: inherit; text-decoration: none; transition: background 0.2s ease; }
     a.v2-stat-item:hover .v2-stat-label { color: var(--accent, #FEBD17); }
-    .mog-visit { margin-top: var(--sp-38); padding: var(--sp-23) var(--sp-23) var(--sp-23); border: 1px solid rgba(254,189,23,0.35); background: rgba(254,189,23,0.05); }
-    .mog-visit-title { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent, #FEBD17); margin-bottom: var(--sp-11); }
-    .mog-feature-text .mog-visit-text { margin: 0 0 var(--sp-11); color: rgba(255,255,255,0.85); }
-    .mog-visit-addr { font-style: normal; font-size: 14px; color: rgba(255,255,255,0.6); margin-bottom: var(--sp-22); }
     .mog-feature-ctas { display: flex; flex-wrap: wrap; gap: var(--sp-22); align-items: center; }
     .mog-feature-ctas .mog-feature-link { color: #fff; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-    /* Photo strip: each photo at its natural aspect (flex = width/height), so faces never crop */
-    .mog-feature-photos { display: flex; gap: var(--sp-17); margin-top: var(--sp-68); }
-    .mog-feature-photos img { flex-basis: 0; min-width: 0; width: 100%; height: auto; display: block; }
     @media (max-width: 1024px) {
       .mog-feature { padding: var(--sp-68) var(--sp-34); }
       .mog-feature-grid { grid-template-columns: 1fr; gap: var(--sp-38); }
     }
     @media (max-width: 600px) {
       .mog-feature { padding: var(--sp-53) 16px; }
-      .mog-feature-photos { flex-direction: column; gap: var(--sp-11); margin-top: var(--sp-38); }
-      .mog-feature-photos img { flex: none !important; }
     }
 </style>
 </head>
@@ -560,6 +551,7 @@
     <ul class="nav-links" id="nav-links">
       <li><a href="/" class="active">Home</a></li>
       <li><a href="/rentals">Rentals</a></li>
+      <li><a href="/permanent-installations">Permanent</a></li>
       <li><a href="/add-ons">Add-ons</a></li>
       <li><a href="/gallery">Gallery</a></li>
       <li><a href="/about">About</a></li>
@@ -703,22 +695,11 @@
           <blockquote>&ldquo;I started writing in the mid-eighties. Nobody I painted with back then imagined graffiti in a museum, and I never pictured something I built ending up in one.&rdquo;</blockquote>
           <figcaption>Alex Beim, founder of Graffiti+</figcaption>
         </figure>
-        <div class="mog-visit">
-          <div class="mog-visit-title">Paint it in Miami</div>
-          <p class="mog-visit-text">Pick up a can, paint the boxcar, then bench your piece on your phone. Open to every museum visitor, every day the museum is open.</p>
-          <address class="mog-visit-addr">Museum of Graffiti &middot; 276 NW 26th Street, Wynwood, Miami</address>
-          <div class="mog-feature-ctas">
-            <a class="btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Museum+of+Graffiti%2C+276+NW+26th+St%2C+Miami%2C+FL+33127" target="_blank" rel="noopener">Get directions</a>
-            <a class="mog-feature-link" href="https://museumofgraffiti.com/" target="_blank" rel="noopener">Hours &amp; tickets &rarr;</a>
-            <a class="mog-feature-link" href="/gal/museum-of-graffiti-miami.html">Read the story &rarr;</a>
-          </div>
+        <div class="mog-feature-ctas">
+          <a class="btn-primary" href="/gal/museum-of-graffiti-miami.html">Read the story</a>
+          <a class="mog-feature-link" href="/permanent-installations">Bring it to your museum &rarr;</a>
         </div>
       </div>
-    </div>
-    <div class="mog-feature-photos">
-      <img style="flex:0.9105" src="/images/mog-lee-quinones-alex.webp" width="1200" height="1318" alt="Lee Quiñones and Alex Beim in front of Lee's piece on the Graffiti+ boxcar at the Museum of Graffiti" loading="lazy">
-      <img style="flex:1.7778" src="/images/mog-alex-martha-cooper.webp" width="1600" height="900" alt="Alex Beim with photographer Martha Cooper outside the Museum of Graffiti in Wynwood" loading="lazy">
-      <img style="flex:1.7778" src="/images/mog-blue-yellow-piece.webp" width="1600" height="900" alt="A writer finishing a blue-and-yellow wildstyle piece across the Graffiti+ boxcar at the Museum of Graffiti, Miami" loading="lazy">
     </div>
   </div>
 </section>
@@ -734,25 +715,6 @@
     }, { rootMargin: '200px 0px' }).observe(v);
   })();
 </script>
-
-<!-- 3. ORIGIN -->
-<section class="v2-origin">
-  <div class="v2-origin-label">The Original</div>
-  <div class="v2-origin-inner">
-    <div class="v2-origin-left">
-      <h2 class="v2-origin-heading">Two decades in,<br>and still perfecting it.<br>It's our most authentic experience yet,<br>and we're still pushing.</h2>
-      <div class="v2-origin-text">
-        <p>Graffiti+ started in Vancouver in 2008, not as a product, but as a question: what happens when you put real spray-can tools in people's hands, in public, at scale? We started by projecting onto city buildings, asking writers to test it before anyone else got near it. What came back wasn't feedback. It was participation.</p>
-        <p>Since then we've run <a href="/gallery">500+ activations on six continents</a> for brands including Louis Vuitton, Nike, Chanel, Hennessy, Porsche, Google, and IBM. The technology has evolved. The premise hasn't. Eighteen years of doing one thing, done right.</p>
-      </div>
-    </div>
-    <div class="v2-origin-video">
-      <video autoplay muted loop playsinline preload="metadata" poster="/images/eighteen-years-poster.jpg">
-        <source src="/vid/eighteen-years.mp4" type="video/mp4">
-      </video>
-    </div>
-  </div>
-</section>
 
 <!-- 4. LOGO TICKER -->
 <div class="v2-ticker-label">Trusted by world-class brands</div>
@@ -797,6 +759,25 @@
     <div class="v2-tick-logo"><img src="/images/logos/williams-racing.svg" alt="Williams Racing"></div>
   </div>
 </div>
+
+<!-- 3. ORIGIN -->
+<section class="v2-origin">
+  <div class="v2-origin-label">The Original</div>
+  <div class="v2-origin-inner">
+    <div class="v2-origin-left">
+      <h2 class="v2-origin-heading">Two decades in,<br>and still perfecting it.<br>It's our most authentic experience yet,<br>and we're still pushing.</h2>
+      <div class="v2-origin-text">
+        <p>Graffiti+ started in Vancouver in 2008, not as a product, but as a question: what happens when you put real spray-can tools in people's hands, in public, at scale? We started by projecting onto city buildings, asking writers to test it before anyone else got near it. What came back wasn't feedback. It was participation.</p>
+        <p>Since then we've run <a href="/gallery">500+ activations on six continents</a> for brands including Louis Vuitton, Nike, Chanel, Hennessy, Porsche, Google, and IBM. The technology has evolved. The premise hasn't. Eighteen years of doing one thing, done right.</p>
+      </div>
+    </div>
+    <div class="v2-origin-video">
+      <video autoplay muted loop playsinline preload="metadata" poster="/images/eighteen-years-poster.jpg">
+        <source src="/vid/eighteen-years.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
 
 <!-- 5. HOW IT WORKS -->
 <section class="v4-how">
@@ -1589,7 +1570,7 @@
 <!-- Photo lightbox: the How it works and Museum photos drew dead and rage clicks
      (people expect them to open). Click/tap opens the full image; Esc, tap or X closes. -->
 <style>
-  .v4-how-img img, .mog-feature-photos img { cursor: zoom-in; }
+  .v4-how-img img { cursor: zoom-in; }
   .zoom-overlay { position: fixed; inset: 0; z-index: 10000; background: rgba(0,7,9,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 56px 20px 24px; opacity: 0; transition: opacity .25s ease; cursor: zoom-out; }
   .zoom-overlay.is-open { opacity: 1; }
   .zoom-overlay img { max-width: min(1400px, 100%); max-height: calc(100svh - 140px); width: auto; height: auto; object-fit: contain; display: block; }
@@ -1598,7 +1579,7 @@
 </style>
 <script>
   (function () {
-    var imgs = document.querySelectorAll('.v4-how-img img, .mog-feature-photos img');
+    var imgs = document.querySelectorAll('.v4-how-img img');
     if (!imgs.length) return;
     var ov, big, cap, last;
     function close() {
