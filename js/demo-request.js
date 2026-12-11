@@ -59,13 +59,13 @@
         '<button type="button" class="gd-close" aria-label="Close">&times;</button>' +
         '<div class="gd-body">' +
           '<h2 id="gd-title">Book a demo</h2>' +
-          '<p class="gd-sub">Tell us a little about your event. We get back to you fast to set up a call and a live demo.</p>' +
+          '<p class="gd-sub">Tell us a little about your event or space. We get back to you fast to set up a call and a live demo.</p>' +
           '<form class="gd-form" novalidate>' +
             '<div class="gd-field"><label for="gd-name">Name</label><input id="gd-name" name="name" autocomplete="name" required></div>' +
             '<div class="gd-field"><label for="gd-email">Email</label><input id="gd-email" name="email" type="email" autocomplete="email" required></div>' +
-            '<div class="gd-field"><label for="gd-date">Event date</label><input id="gd-date" name="event_date" placeholder="Approx. is fine"></div>' +
+            '<div class="gd-field"><label for="gd-date">Date or timeline</label><input id="gd-date" name="event_date" placeholder="Approx. is fine"></div>' +
             '<div class="gd-field"><label for="gd-city">City / venue</label><input id="gd-city" name="city"></div>' +
-            '<div class="gd-field is-wide"><label for="gd-details">What are you planning?</label><textarea id="gd-details" name="details" placeholder="Brand launch, festival, conference, audience size..."></textarea></div>' +
+            '<div class="gd-field is-wide"><label for="gd-details">What are you planning?</label><textarea id="gd-details" name="details" placeholder="Brand launch, festival, museum or store install, audience size..."></textarea></div>' +
             '<div class="gd-hp" aria-hidden="true"><label>Company URL<input name="company_url" tabindex="-1" autocomplete="off"></label></div>' +
             '<p class="gd-error" role="alert"></p>' +
             '<button type="submit" class="gd-submit">Send request</button>' +
@@ -136,6 +136,7 @@
     e.preventDefault();
     errBox.classList.remove('is-shown');
     if (form.company_url.value) return;                       // honeypot
+    ['name', 'email', 'event_date', 'city', 'details'].forEach(function (n) { form[n].value = form[n].value.trim(); });
     if (!form.name.value.trim()) { showError('Please add your name.'); form.name.focus(); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim())) { showError('Please add a valid email so we can reply.'); form.email.focus(); return; }
 
@@ -147,7 +148,9 @@
 
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending...';
-    fetch(ENDPOINT, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl && setTimeout(function () { ctrl.abort(); }, 20000);
+    fetch(ENDPOINT, { method: 'POST', body: data, headers: { 'Accept': 'application/json' }, signal: ctrl ? ctrl.signal : undefined })
       .then(function (res) {
         if (!res.ok) throw new Error('failed');
         overlay.querySelector('.gd-body').style.display = 'none';
@@ -157,7 +160,7 @@
       .catch(function () {
         showError('That did not go through. Please email ' + EMAIL + ' or call ' + PHONE + '.');
       })
-      .then(function () { submitBtn.disabled = false; submitBtn.textContent = 'Send request'; });
+      .then(function () { clearTimeout(timer); submitBtn.disabled = false; submitBtn.textContent = 'Send request'; });
   }
 
   document.addEventListener('click', function (e) {
