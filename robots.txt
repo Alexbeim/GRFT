@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 # Unlisted experiments + private trace data — keep out of indexing
 Disallow: /lab.html
+Disallow: /test-typing.html
+Disallow: /test-typing-marker.html
 Disallow: /painter.html
 Disallow: /tag-designer.html
 Disallow: /partner-intake.html
