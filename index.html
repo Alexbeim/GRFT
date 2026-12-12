@@ -234,7 +234,7 @@
   </script>
 
   <link rel="stylesheet" href="/style.css?v=email7">
-  <link rel="stylesheet" href="/style-v4.css?v=email7">
+  <link rel="stylesheet" href="/style-v4.css?v=rhythm3">
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
     // Only load on production — keeps localhost / dev sessions out of Clarity data.
@@ -540,7 +540,7 @@
     }
 </style>
 </head>
-<body>
+<body class="page-home">
 
 <!-- NAV -->
 <nav>
@@ -653,7 +653,7 @@
   </div>
 </section>
 
-<!-- 2. STATS BAR -->
+<!-- 2. STATS BAR (hidden Dec 2026, remove the comment markers to restore)
 <div class="v2-stats-bar">
   <a class="v2-stat-item" href="/about">
     <span class="v2-stat-num grft">18</span>
@@ -675,49 +675,9 @@
     <span class="v2-stat-label">Vancouver, BC</span>
   </a>
 </div>
-
-<!-- MUSEUM OF GRAFFITI FEATURE: permanent install, opened Dec 2026 with Names on the Line. -->
-<section class="mog-feature" aria-labelledby="mog-feature-title">
-  <div class="mog-feature-inner">
-    <div class="mog-feature-label">Now permanent &middot; Museum of Graffiti, Miami</div>
-    <div class="mog-feature-grid">
-      <figure class="mog-feature-video">
-        <video muted loop playsinline preload="none" data-no-sound poster="/images/posters/museum-of-graffiti-miami.webp" aria-label="Lee Quiñones painting a piece across the Graffiti+ boxcar at the Museum of Graffiti in Wynwood, Miami">
-          <source src="/vid/museum-of-graffiti-miami-720.mp4" type="video/mp4" media="(max-width: 900px)">
-          <source src="/vid/museum-of-graffiti-miami.mp4" type="video/mp4">
-        </video>
-        <figcaption><a href="https://www.leequinones.com/" target="_blank" rel="noopener">Lee Qui&ntilde;ones</a> painting the boxcar, opening week.</figcaption>
-      </figure>
-      <div class="mog-feature-text">
-        <h2 id="mog-feature-title">Twenty years in, we made it to the Museum of Graffiti.</h2>
-        <p>Graffiti+ is now a permanent feature at the <a href="https://museumofgraffiti.com/" target="_blank" rel="noopener">Museum of Graffiti</a> in Wynwood. It opened with <em>Names on the Line: Graffiti, Monikers &amp; the American Railroad</em>, the museum's show on graffiti and the freight train. Visitors paint a boxcar sitting on real ballast and rail, then scan a QR code and bench their piece on their phone as it rolls past.</p>
-        <figure class="mog-feature-quote">
-          <blockquote>&ldquo;I started writing in the mid-eighties. Nobody I painted with back then imagined graffiti in a museum, and I never pictured something I built ending up in one.&rdquo;</blockquote>
-          <figcaption>Alex Beim, founder of Graffiti+</figcaption>
-        </figure>
-        <div class="mog-feature-ctas">
-          <a class="btn-primary" href="/gal/museum-of-graffiti-miami.html">Read the story</a>
-          <a class="mog-feature-link" href="/permanent-installations">Bring it to your museum &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-  // Load + play the feature video only while it's on screen (keeps the home page light)
-  (function () {
-    var v = document.querySelector('.mog-feature-video video');
-    if (!v) return;
-    var play = function () { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); };
-    if (!('IntersectionObserver' in window)) { play(); return; }
-    new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) play(); else if (!v.paused) v.pause(); });
-    }, { rootMargin: '200px 0px' }).observe(v);
-  })();
-</script>
+-->
 
 <!-- 4. LOGO TICKER -->
-<div class="v2-ticker-label">Trusted by world-class brands</div>
 <div class="v2-ticker">
   <div class="v2-ticker-track" aria-hidden="true">
     <div class="v2-tick-logo"><img src="/images/logos/nike.svg" alt="Nike"></div>
@@ -765,7 +725,7 @@
   <div class="v2-origin-label">The Original</div>
   <div class="v2-origin-inner">
     <div class="v2-origin-left">
-      <h2 class="v2-origin-heading">Two decades in,<br>and still perfecting it.<br>It's our most authentic experience yet,<br>and we're still pushing.</h2>
+      <h2 class="v2-origin-heading">Proven at 500+ events.<br>True to the culture.</h2>
       <div class="v2-origin-text">
         <p>Graffiti+ started in Vancouver in 2008, not as a product, but as a question: what happens when you put real spray-can tools in people's hands, in public, at scale? We started by projecting onto city buildings, asking writers to test it before anyone else got near it. What came back wasn't feedback. It was participation.</p>
         <p>Since then we've run <a href="/gallery">500+ activations on six continents</a> for brands including Louis Vuitton, Nike, Chanel, Hennessy, Porsche, Google, and IBM. The technology has evolved. The premise hasn't. Eighteen years of doing one thing, done right.</p>
@@ -939,7 +899,7 @@
       <div class="v2-product-content">
         <h3>LED Wall</h3>
         <p>Modular panels. Bright enough for daylight. Built for large crowds and outdoor events.</p>
-        <span class="v2-product-link">Explore →</span>
+        <span class="v2-product-actions"><span class="v2-product-link">Explore →</span><span class="v2-product-link v2-product-quote" role="button" data-demo="quote-led">Get a quote</span></span>
       </div>
     </a>
 
@@ -953,7 +913,7 @@
       <div class="v2-product-content">
         <h3>LCD Display</h3>
         <p>Sharp, high-resolution screens for indoor activations and controlled environments.</p>
-        <span class="v2-product-link">Explore →</span>
+        <span class="v2-product-actions"><span class="v2-product-link">Explore →</span><span class="v2-product-link v2-product-quote" role="button" data-demo="quote-lcd">Get a quote</span></span>
       </div>
     </a>
 
@@ -967,7 +927,7 @@
       <div class="v2-product-content">
         <h3>Projection</h3>
         <p>Large-scale mapping onto any surface. Zero footprint, maximum presence.</p>
-        <span class="v2-product-link">Explore →</span>
+        <span class="v2-product-actions"><span class="v2-product-link">Explore →</span><span class="v2-product-link v2-product-quote" role="button" data-demo="quote-projection">Get a quote</span></span>
       </div>
     </a>
 
@@ -990,7 +950,7 @@
         <div class="v4-highlight-client">Nike Jordan · NBA All-Star Games 2025</div>
         <h3>Jayson Tatum tagged his own basketball.</h3>
         <p>Jordan brought us in to power their pop-up activation space at NBA All-Star weekend. Fans designed custom 3D basketballs using our tech, then took their art home in AR, perfect for sharing. The vibes were electric, and even Jayson Tatum jumped in to tag his own ball.</p>
-        <a href="/gal/nba-all-star-2025.html" class="v4-highlight-link">View project →</a>
+        <div class="v4-highlight-actions"><a href="/gal/nba-all-star-2025.html" class="v4-highlight-link">View project →</a><a href="mailto:info@graffitiplus.io?subject=Graffiti%2B%20enquiry" class="v4-highlight-link v4-quote-link" data-demo="similar-nba-all-star-2025">Request a similar activation →</a></div>
       </div>
     </div>
 
@@ -1002,7 +962,7 @@
         <div class="v4-highlight-client">The Walt Disney Company · Comicon Toronto 2025</div>
         <h3>Design it. Press it. Walk away wearing it.</h3>
         <p>We teamed up with Disney at Comicon Toronto to power the main activation booth for the Daredevil series launch. Fans painted bold designs on our screens, which were instantly printed as custom T-shirts. Our booth became the standout moment of the entire event.</p>
-        <a href="/gal/disney-comiccon-toronto.html" class="v4-highlight-link">View project →</a>
+        <div class="v4-highlight-actions"><a href="/gal/disney-comiccon-toronto.html" class="v4-highlight-link">View project →</a><a href="mailto:info@graffitiplus.io?subject=Graffiti%2B%20enquiry" class="v4-highlight-link v4-quote-link" data-demo="similar-disney-comiccon-toronto">Request a similar activation →</a></div>
       </div>
     </div>
 
@@ -1014,7 +974,7 @@
         <div class="v4-highlight-client">Modelo · Rolling Loud 2025, LA &amp; Miami</div>
         <h3>Hip hop culture, activated.</h3>
         <p>We partnered with Modelo to level up the fan experience at Rolling Loud in LA and Miami, giving music lovers a chance to tap into their inner artist and engage with the core elements of hip hop culture. Moments fans shared across social, amplifying the vibe far beyond the festival grounds.</p>
-        <a href="/gal/modelo-rolling-loud.html" class="v4-highlight-link">View project →</a>
+        <div class="v4-highlight-actions"><a href="/gal/modelo-rolling-loud.html" class="v4-highlight-link">View project →</a><a href="mailto:info@graffitiplus.io?subject=Graffiti%2B%20enquiry" class="v4-highlight-link v4-quote-link" data-demo="similar-modelo-rolling-loud">Request a similar activation →</a></div>
       </div>
     </div>
 
@@ -1026,7 +986,7 @@
         <div class="v4-highlight-client">Samsung · Galaxy Z Flip 7 Launch, SoHo NYC</div>
         <h3>Custom can. Live wall. Built for everyone.</h3>
         <p>For the Galaxy Z Flip 7 launch at Samsung's Galaxy Experience Space in SoHo, we ran the LED wall through August 2025 in collaboration with Cheil Worldwide. Guests selected colours and nozzle settings directly on the Flip 7, then tagged the wall in real time with a custom 3D-printed spray can. Dialled in for experienced writers and first-timers alike.</p>
-        <a href="/gal/samsung-galaxy-z-flip-7-launch-nyc.html" class="v4-highlight-link">View project →</a>
+        <div class="v4-highlight-actions"><a href="/gal/samsung-galaxy-z-flip-7-launch-nyc.html" class="v4-highlight-link">View project →</a><a href="mailto:info@graffitiplus.io?subject=Graffiti%2B%20enquiry" class="v4-highlight-link v4-quote-link" data-demo="similar-samsung-galaxy-z-flip-7-launch-nyc">Request a similar activation →</a></div>
       </div>
     </div>
 

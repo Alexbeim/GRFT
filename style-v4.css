@@ -10,7 +10,7 @@
   font-family: "GraffitiPlus Display";
   /* Bump the ?v= query whenever the woff2 changes so cached browsers
      fetch the new file instead of using the stale one. */
-  src: url("Fonts/GraffitiPlusDisplay-Regular.woff2?v=3") format("woff2");
+  src: url("Fonts/amsterdam-graffiti.ttf?v=1") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -26,6 +26,9 @@
   /* Letting natural irregular bottoms read as graffiti — disable line-height
      collapse and provide breathing room around descender-style glyphs. */
   line-height: 0.95;
+  /* Amsterdam Graffiti: open letters slightly so they don't overlap, tighten word gaps */
+  letter-spacing: 0.04em;
+  word-spacing: -0.1em;
 }
 
 /* ── DESIGN TOKENS ── */
@@ -3741,3 +3744,74 @@ nav .nav-cta:hover { transform: translateY(-1px); opacity: 0.9; color: #000d10 !
   .nav-right { gap: 14px; }
   nav .nav-cta { font-size: 12px !important; padding: 9px 13px; letter-spacing: 0.02em; }
 }
+
+/* ── Mid-page quote CTAs (open the demo-request form via [data-demo]) ── */
+.v2-product-actions { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.v2-product-link.v2-product-quote { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; cursor: pointer; }
+.v2-product-link.v2-product-quote:hover { background: var(--accent); color: var(--obsidian); box-shadow: none; }
+.v4-highlight-card .v4-highlight-actions { margin-top: auto; padding-top: var(--sp-22); display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; }
+.v4-highlight-card .v4-highlight-actions .v4-highlight-link { margin-top: 0; padding-top: 0; }
+
+/* Origin section as a solid black block */
+.v2-origin { background: var(--obsidian); border-top: 0; }
+.v2-origin .v2-origin-label { color: var(--accent); }
+.v2-origin .v2-origin-heading { color: var(--canvas); }
+.v2-origin .v2-origin-text p { color: rgba(255,255,255,0.72); }
+.v2-origin .v2-origin-text a { color: var(--canvas); text-decoration-color: var(--accent); }
+/* Equal yellow space above and below the video: the label adds 48px above the grid,
+   so bottom padding = top padding + 48, and the video is centred against the text. */
+@media (min-width: 901px) {
+  .v2-origin { padding-top: 56px; padding-bottom: 104px; }
+  .v2-origin-inner { align-items: center; }
+  .v2-origin-video { align-self: center; }
+}
+@media (max-width: 900px) {
+  .v2-origin { padding-bottom: 48px; }
+  .v2-origin-inner { gap: 48px; }
+}
+.v2-origin .v2-origin-text a:hover { color: var(--accent); opacity: 1; }
+
+/* ── Consistent section rhythm, site-wide: equal space top and bottom of every content section. ── */
+:root { --section-pad-y: 80px; }
+@media (max-width: 900px) { :root { --section-pad-y: 56px; } }
+.v4-how,
+.v4-use-cases,
+.v4-for-everyone,
+.v2-products,
+.v4-highlights,
+.v4-testimonials,
+.v4-community,
+.v4-faq,
+.contact-section { padding-top: var(--section-pad-y) !important; padding-bottom: var(--section-pad-y) !important; }
+/* Remove inner spacing that doubled the section padding on the home page */
+.v4-fe-header { padding-top: 0 !important; }
+.v2-products-grid { padding-bottom: 0 !important; }
+/* Back-to-back sections with the same dark background: drop the second one's top
+   padding so the gap isn't doubled (80 + 80 read as one huge empty band). */
+.v4-use-cases + .v4-for-everyone,
+.v4-for-everyone + .v2-products,
+.v4-testimonials + .v4-community { padding-top: 0 !important; }
+/* Zero Mess strip: same height as the logo banner (106px), one row at every width */
+.v4-tagline-strip { height: 106px; box-sizing: border-box; padding: 0 clamp(12px, 2.4vw, 34px) !important; overflow: hidden; gap: 0 !important; flex-direction: row !important; flex-wrap: nowrap !important; align-items: center; justify-content: space-evenly !important; }
+.v4-tagline-text { flex: 0 1 auto !important; width: auto !important; font-size: clamp(1.5rem, 7vw, 6rem) !important; line-height: 1 !important; margin: 0 !important; padding: 0 0.1em !important; }
+/* Optical centring: the font's glyphs sit low in their box; nudge up so the visible
+   letters have equal space above and below (measured on rendered pixels). */
+.v4-tagline-text { position: relative; top: -0.08em; }
+
+/* Site-wide sections (rental, city, permanent, about, add-ons pages) on the same rhythm */
+.rental-includes,
+.v4-faq,
+.pi-section,
+.contact-section { padding-top: var(--section-pad-y) !important; padding-bottom: var(--section-pad-y) !important; }
+.tl-founder { padding-top: var(--section-pad-y) !important; padding-bottom: var(--section-pad-y) !important; }
+/* Rental case grids start flush under their hero; only even out the bottom.
+   (Asia/LatAm group pages override this inline, which is kept.) */
+.v4-rental-cases { padding-bottom: var(--section-pad-y); }
+.addons-grid { padding-top: var(--section-pad-y) !important; padding-bottom: var(--section-pad-y) !important; }
+/* Back-to-back sections with the same background: no doubled gap */
+.rental-includes + .rental-includes,
+.v4-rental-cases + .v4-faq,
+.tl-about + .tl-founder { padding-top: 0 !important; }
+.rental-cards + .v4-rental-cases { padding-top: var(--section-pad-y) !important; }
+/* Remove the 1px dark line above the "Let's talk" yellow block on every page */
+.contact-section { border-top: 0 !important; }
