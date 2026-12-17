@@ -3827,7 +3827,7 @@ nav .nav-cta:hover { transform: translateY(-1px); opacity: 0.9; color: #000d10 !
   justify-content: flex-end;
   padding: var(--sp-22);
   background:
-    linear-gradient(to bottom, rgba(0,13,16,0.7) 0%, transparent 22%),
+    linear-gradient(to bottom, rgba(0,13,16,0.8) 0%, transparent 26%),
     linear-gradient(to top, rgba(0,13,16,0.9) 0%, rgba(0,13,16,0.35) 28%, transparent 50%);
   font-size: clamp(20px, 1.75vw, 26px);
   line-height: 1.15;
@@ -3843,10 +3843,10 @@ nav .nav-cta:hover { transform: translateY(-1px); opacity: 0.9; color: #000d10 !
   border-radius: 0;
   background: none;
   color: var(--accent);
-  text-shadow: 0 1px 6px rgba(0,13,16,0.6);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  text-shadow: 0 1px 8px rgba(0,13,16,0.85);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   line-height: 1.2;
   white-space: nowrap;
