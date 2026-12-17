@@ -8,8 +8,8 @@
 (function () {
   var ENDPOINT = 'https://formspree.io/f/xwleovkr';
   var EMAIL = 'info@graffitiplus.io';
-  var PHONE = '+1 (604) 710-3091';
-  var PHONE_HREF = 'tel:+16047103091';
+  var PHONE = '+1 (323) 991-6463';
+  var PHONE_HREF = 'tel:+13239916463';
 
   var css = [
     '.gd-overlay{position:fixed;inset:0;z-index:10000;background:rgba(0,7,9,0.78);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .25s ease;}',
