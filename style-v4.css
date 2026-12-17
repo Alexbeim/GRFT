@@ -3815,3 +3815,44 @@ nav .nav-cta:hover { transform: translateY(-1px); opacity: 0.9; color: #000d10 !
 .rental-cards + .v4-rental-cases { padding-top: var(--section-pad-y) !important; }
 /* Remove the 1px dark line above the "Let's talk" yellow block on every page */
 .contact-section { border-top: 0 !important; }
+
+/* ── GALLERY CARDS v2 — one-line title at the bottom, city tag top-right ──
+   Caption markup: <span class="gc-title">…</span><br><span class="gc-city">…</span>
+   (the <br> stays so js/gal-nav.js can still split name / location). */
+.gallery-item .gallery-caption {
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--sp-22);
+  background:
+    linear-gradient(to bottom, rgba(0,13,16,0.7) 0%, transparent 22%),
+    linear-gradient(to top, rgba(0,13,16,0.9) 0%, rgba(0,13,16,0.35) 28%, transparent 50%);
+  font-size: clamp(20px, 1.75vw, 26px);
+  line-height: 1.15;
+}
+.gallery-item .gallery-caption br { display: none; }
+.gallery-item .gc-title { text-wrap: balance; }
+.gallery-item .gc-city {
+  position: absolute;
+  top: var(--sp-22);
+  right: var(--sp-22);
+  max-width: calc(100% - 44px);
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--accent);
+  text-shadow: 0 1px 6px rgba(0,13,16,0.6);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 560px) {
+  .gallery-item .gallery-caption { font-size: 24px; }
+}
