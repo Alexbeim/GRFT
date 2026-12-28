@@ -234,7 +234,7 @@
   </script>
 
   <link rel="stylesheet" href="/style.css?v=email7">
-  <link rel="stylesheet" href="/style-v4.css?v=rhythm3">
+  <link rel="stylesheet" href="/style-v4.css?v=contact1">
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
     // Only load on production — keeps localhost / dev sessions out of Clarity data.
@@ -1125,17 +1125,18 @@
     margin: 18px 0 0;
     font-size: 16px;
     letter-spacing: 0.02em;
-    color: rgba(255,255,255,0.7);
+    color: var(--obsidian);
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 12px;
     user-select: all;
   }
   .contact-copy-btn {
     background: none;
-    border: 1px solid rgba(255,255,255,0.25);
-    color: rgba(255,255,255,0.6);
+    border: 1px solid var(--obsidian);
+    color: var(--obsidian);
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -1143,9 +1144,9 @@
     padding: 6px 12px;
     cursor: pointer;
     user-select: none;
-    transition: border-color 0.2s, color 0.2s;
+    transition: background 0.2s, color 0.2s;
   }
-  .contact-copy-btn:hover { border-color: var(--accent, #FEBD17); color: var(--accent, #FEBD17); }
+  .contact-copy-btn:hover { background: var(--obsidian); color: var(--accent, #FEBD17); }
 </style>
 <script>
   document.getElementById('contact-copy-btn').addEventListener('click', function () {

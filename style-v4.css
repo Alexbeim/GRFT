@@ -3722,6 +3722,10 @@ footer {
 .btn-email:hover { background: var(--canvas); color: var(--obsidian); }
 .btn-email:hover::after { transform: translateX(8px); }
 .btn-email:focus-visible { outline: 3px solid var(--obsidian); outline-offset: 3px; }
+/* Phones: stack the second button (Call) flush left under the first, with a gap */
+@media (max-width: 700px) {
+  .contact-email-cta .btn-email + .btn-email { display: flex; width: fit-content; margin: 10px 0 0 !important; }  /* beats the inline margin-left */
+}
 
 /* ── Nav "Book a demo" CTA — shared across all pages (was inline on index) ── */
 .nav-right { display: flex; align-items: center; gap: 30px; }
