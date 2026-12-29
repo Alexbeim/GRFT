@@ -39,7 +39,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta property="og:locale" content="en_US">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebPage","name":"Can I get this at home?","url":"https://graffitiplus.io/at-home","description":"A version of Graffiti+ for your own screen is coming in 2027. Join the list to hear about it first.","inLanguage":"en-US","isPartOf":{"@id":"https://graffitiplus.io/#website"},"publisher":{"@id":"https://graffitiplus.io/#organization"}}
+  {"@context":"https://schema.org","@type":"WebPage","name":"Digital graffiti for your home","url":"https://graffitiplus.io/at-home","description":"We bring digital graffiti walls to events around the world. In 2027 one is coming for your home, on your own screen. Join the list to hear about it first.","inLanguage":"en-US","isPartOf":{"@id":"https://graffitiplus.io/#website"},"publisher":{"@id":"https://graffitiplus.io/#organization"}}
   </script>
   <style>
     .ah-hero { background: radial-gradient(58% 90% at 73% 42%, #17343a 0, var(--obsidian) 78%) var(--obsidian); color: #fff; padding: 64px var(--sp-60) 0; overflow: hidden; overflow: clip; }
@@ -47,7 +47,7 @@
     .ah-hero h1 { font-size: clamp(2.8rem, 5.6vw, 5.2rem); font-weight: 700; line-height: 1; letter-spacing: -0.04em; margin: 0 0 22px; text-wrap: balance; }
     .ah-when { color: var(--accent); font-size: clamp(1.5rem, 2.6vw, 2.25rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 24px; }
     .ah-hero p.ah-lede { font-size: 18px; line-height: 1.6; color: rgba(255,255,255,0.78); max-width: 38ch; margin: 0 0 34px; }
-    .ah-hero-in > div:first-child { padding-bottom: 64px; }
+    .ah-hero-in > div:first-child { padding-bottom: 64px; } .ah-hero-in > div:last-child { align-self: end; }
     .ah-go { display: inline-flex; align-items: center; gap: 28px; background: var(--accent); color: var(--obsidian); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; padding: 22px 26px; transition: background .18s ease-out; }
     .ah-go::after { content: "\2192"; font-size: 20px; letter-spacing: 0; transition: transform .35s cubic-bezier(0.22,1,0.36,1); }
     .ah-go:hover { background: #fff; } .ah-go:hover::after { transform: translateX(8px); }
@@ -131,6 +131,7 @@
     .ah-done a { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
     [hidden] { display: none !important; }
 
+    @media (max-width: 1280px) { .ah-tools { flex-wrap: wrap; margin-top: 30px; } .ah-tools span { flex: 0 0 100%; margin: 0 0 14px; } }
     @media (max-width: 900px) {
       .ah-hero { padding: 44px var(--sp-34) 0; }
       .ah-hero-in, .ah-list-in { grid-template-columns: minmax(0,1fr); gap: 40px; }
@@ -144,7 +145,7 @@
       .ah-know dl { grid-template-columns: minmax(0,1fr); gap: 32px; }
       .ah-form { grid-template-columns: minmax(0,1fr); }
       .ah-form button { justify-self: stretch; }
-      .ah-tools { gap: 2px; margin-top: 26px; flex-wrap: wrap; } .ah-tools span { flex: 0 0 100%; margin: 0 0 14px; font-size: 16px; }
+      .ah-tools { gap: 2px; margin-top: 26px; } .ah-tools span { font-size: 16px; }
       .ah-tools .ah-m, .ah-tools .ah-m svg { width: 44px; } .ah-tools .ah-buff { margin-left: 8px; font-size: 14px; }
     }
     @media (prefers-reduced-motion: reduce) { .ah-go, .ah-go::after, .ah-pen, .ah-pen svg, .ah-tools .ah-m { transition: none; } }
@@ -271,7 +272,7 @@
       </form>
       <div class="ah-done" id="ah-done" tabindex="-1" hidden>
         <h3>Check your email.</h3>
-        <p id="ah-done-text">Tap the link we just sent and you're on the list. We'll write when there's something to show.</p>
+        <p id="ah-done-text">Tap the link we just sent and you're on the list. We'll keep you posted.</p>
         <a href="/gallery">See what people have painted so far</a>
       </div>
     </div>
