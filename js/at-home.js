@@ -163,9 +163,9 @@
 
   var bar = document.getElementById('ah-tools');
   /* the tail end of the same marker, standing in the tray */
-  var USE = '<use href="#grft" class="C" width="92" height="38.1" transform="translate(5 114) rotate(-90)"/>', BODY = 'M2 86V19c0-3 2-5 5-5h34c3 0 5 2 5 5v67Z';
-  var CAP = '<svg viewBox="0 0 48 86" aria-hidden="true"><path class="trim" d="M7 16V8c0-4 3-7 7-7h20c4 0 7 3 7 7v8Z"/><path d="M7 16V8c0-4 3-7 7-7h20c4 0 7 3 7 7v8Z" fill="url(#pb)"/>' +
-    '<path d="' + BODY + '" fill="#eef5f5" fill-opacity=".62"/><path d="M4 21q10-4 20 0t20 0v75H4Z" fill="currentColor"/>' + USE.replace('C', 't-black') +
+  var USE = '<use href="#grft" class="C" width="92" height="38.1" transform="translate(5 114) rotate(-90)"/>', BODY = 'M2 140V19c0-3 2-5 5-5h34c3 0 5 2 5 5v121Z';
+  var CAP = '<svg viewBox="0 0 48 140" aria-hidden="true"><path class="trim" d="M7 16V8c0-4 3-7 7-7h20c4 0 7 3 7 7v8Z"/><path d="M7 16V8c0-4 3-7 7-7h20c4 0 7 3 7 7v8Z" fill="url(#pb)"/>' +
+    '<path d="' + BODY + '" fill="#eef5f5" fill-opacity=".62"/><path d="M4 21q10-4 20 0t20 0v129H4Z" fill="currentColor"/>' + USE.replace('C', 't-black') +
     '<g class="t-wet" clip-path="url(#ah-tray-wet)">' + USE.replace('C', 't-white') + '</g><path d="' + BODY + '" fill="url(#pg)" stroke="#fff" stroke-opacity=".5"/></svg>';
   /* on black paint the black tag would vanish, so the part under paint turns white */
   function tagOn(node, c) { node.classList.toggle('black-ink', c === INKS[0]); }

@@ -78,8 +78,9 @@
     .t-white { color: #fff; } .t-black { color: #000d10; } .t-wet { display: none; } .black-ink .t-wet { display: inline; }
     .ah-tools { display: flex; align-items: flex-end; gap: 10px; margin-top: 42px; }
     .ah-tools span { margin: 0 auto 26px 0; font-size: 18px; font-weight: 700; }
-    .ah-tools .ah-m { width: 48px; height: 86px; border: 0; background: none; padding: 0; cursor: pointer; color: var(--c); transform: translateY(26px); transition: transform .28s cubic-bezier(0.22,1,0.36,1); }
-    .ah-tools .ah-m svg { display: block; width: 48px; height: 86px; }
+    .ah-tools .ah-m { position: relative; width: 48px; height: 86px; border: 0; background: none; padding: 0; cursor: pointer; color: var(--c); transform: translateY(26px); transition: transform .28s cubic-bezier(0.22,1,0.36,1); }
+    /* drawn longer than the button, so a raised marker still runs off the bottom edge */
+    .ah-tools .ah-m svg { position: absolute; left: 0; top: 0; width: 100%; height: auto; }
     .ah-tools .ah-m:hover { transform: translateY(18px); }
     .ah-tools .ah-m[aria-pressed="true"] { transform: translateY(2px); }
     .ah-tools .ah-buff { height: 44px; margin: 0 0 16px 18px; padding: 0; border: 0; background: none; color: #fff; font: 600 15px/44px Inter, sans-serif; text-decoration: underline; text-underline-offset: 5px; cursor: pointer; white-space: nowrap; }
@@ -146,7 +147,7 @@
       .ah-form { grid-template-columns: minmax(0,1fr); }
       .ah-form button { justify-self: stretch; }
       .ah-tools { gap: 2px; margin-top: 26px; } .ah-tools span { font-size: 16px; }
-      .ah-tools .ah-m, .ah-tools .ah-m svg { width: 44px; } .ah-tools .ah-buff { margin-left: 8px; font-size: 14px; }
+      .ah-tools .ah-m { width: 44px; } .ah-tools .ah-buff { margin-left: 8px; font-size: 14px; }
     }
     @media (prefers-reduced-motion: reduce) { .ah-go, .ah-go::after, .ah-pen, .ah-pen svg, .ah-tools .ah-m { transition: none; } }
   </style>
@@ -208,7 +209,7 @@
               <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset=".07" stop-color="#fff" stop-opacity=".5"/><stop offset=".13" stop-color="#fff" stop-opacity=".08"/><stop offset=".19" stop-color="#fff" stop-opacity=".7"/><stop offset=".27" stop-color="#fff" stop-opacity=".62"/><stop offset=".31" stop-color="#fff" stop-opacity=".04"/><stop offset=".72" stop-color="#000" stop-opacity=".03"/><stop offset=".93" stop-color="#000" stop-opacity=".24"/><stop offset=".96" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#000" stop-opacity=".34"/></linearGradient>
               <clipPath id="ah-tube"><rect x="12" y="22" width="88" height="250" rx="7"/></clipPath>
               <clipPath id="ah-wet"><path d="M-26 125Q4 100 40 82T110 37V290H-26Z"/></clipPath>
-              <clipPath id="ah-tray-wet"><path d="M4 21q10-4 20 0t20 0v75H4Z"/></clipPath>
+              <clipPath id="ah-tray-wet"><path d="M4 21q10-4 20 0t20 0v129H4Z"/></clipPath>
             </defs>
             <path d="M46 420V368h18v23.2Z" fill="currentColor"/><path d="M46 420V368h18v23.2Z" fill="url(#pb)" opacity=".6"/>
             <path class="trim" d="M41 378h28l13-28H28Z"/><path d="M41 378h28l13-28H28Z" fill="url(#pb)"/>
@@ -347,6 +348,6 @@
   });
 </script>
 <script defer src="/js/demo-request.js"></script>
-<script defer src="/js/at-home.js"></script>
+<script defer src="/js/at-home.js?v=2"></script>
 </body>
 </html>
