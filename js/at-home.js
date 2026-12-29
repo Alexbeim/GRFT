@@ -22,7 +22,7 @@
     if (field) { field.setAttribute('aria-invalid', 'true'); field.focus(); }
   }
   function thanks() {
-    form.hidden = true; done.hidden = false; done.focus();
+    form.hidden = true; document.getElementById('ah-leave').hidden = true; done.hidden = false; done.focus();
     if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'at-home-list', page_path: location.pathname });
   }
   form.addEventListener('submit', function (e) {
